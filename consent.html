@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <!-- STATUS 2026-11-05: READY FOR DEPLOY — PEWC consent form (form name pewc-consent).
        Form posts to Cloudflare Worker apexx-forms /submit (2026-11-11; was Netlify Forms). Honeypot kept. Archive this HTML with form_version v1.0-2026-11-05.
-       Phone on page: (205) 518-9544 only. Domain: apexxaiofficial.com only. -->
+       Phone on page: (937) 821-8963 only. Domain: apexxaiofficial.com only. -->
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Request a Callback — ApexX AI</title>
   <meta name="description" content="Stop losing jobs to missed calls. Tell ApexX AI about your shop and request a callback so you can hear how our AI receptionist answers." />
@@ -47,7 +47,7 @@
   </style>
 </head>
 <body>
-  <div class="call-strip">Talk to ApexX AI · <a href="tel:+12055189544">(205) 518-9544</a></div>
+  <div class="call-strip">Talk to ApexX AI · <a href="tel:+19378218963">(937) 821-8963</a></div>
 
   <header class="site-header">
     <div class="container nav-inner">
@@ -62,7 +62,7 @@
         <a class="active" href="/consent">Request Callback</a>
       </nav>
       <div class="nav-cta">
-        <a class="btn btn-secondary" href="tel:+12055189544">Call Us</a>
+        <a class="btn btn-secondary" href="tel:+19378218963">Call Us</a>
         <a class="btn btn-primary" href="#consentForm">Request My Callback</a>
       </div>
       <button class="nav-toggle" type="button" aria-label="Menu" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
@@ -87,8 +87,8 @@
 
       <div class="success-box" id="successBox" role="status" aria-live="polite">
         <h3 id="thanksTitle">Got it. Thanks.</h3>
-        <p id="thanksBody">If you checked the consent box, ApexX AI's assistant will call you within a few minutes, during 8am–9pm your local time. Otherwise we'll email you. To hear it answer now, call <a href="tel:+12055189544">(205) 518-9544</a>. Say "stop" on any call or reply STOP to any text to opt out.</p>
-        <p><a class="btn btn-secondary" href="/">Back to Home</a> <a class="btn btn-primary" href="tel:+12055189544">Call (205) 518-9544</a></p>
+        <p id="thanksBody">If you checked the consent box, ApexX AI's assistant will call you within a few minutes, during 8am–9pm your local time. Otherwise we'll email you. To hear it answer now, call <a href="tel:+19378218963">(937) 821-8963</a>. Say "stop" on any call or reply STOP to any text to opt out.</p>
+        <p><a class="btn btn-secondary" href="/">Back to Home</a> <a class="btn btn-primary" href="tel:+19378218963">Call (937) 821-8963</a></p>
       </div>
 
       <div class="form-card" id="formCard">
@@ -163,11 +163,11 @@
           <div class="form-actions">
             <button type="submit" class="btn btn-primary">Request My Callback</button>
           </div>
-          <p class="form-hint">Human fields are required. The consent checkbox is optional and starts unchecked. Submissions are logged for PEWC compliance (IP, user agent, form version, consent text, checkbox state). Questions? Call <a href="tel:+12055189544">(205) 518-9544</a>.</p>
+          <p class="form-hint">Human fields are required. The consent checkbox is optional and starts unchecked. Submissions are logged for PEWC compliance (IP, user agent, form version, consent text, checkbox state). Questions? Call <a href="tel:+19378218963">(937) 821-8963</a>.</p>
         </form>
       </div>
 
-      <p class="pricing-note" style="margin-top:32px;">Want to hear the AI receptionist now? Call <a href="tel:+12055189544">(205) 518-9544</a>. Or <a href="/get-started">get started at apexxaiofficial.com</a>.</p>
+      <p class="pricing-note" style="margin-top:32px;">Want to hear the AI receptionist now? Call <a href="tel:+19378218963">(937) 821-8963</a>. Or <a href="/get-started">get started at apexxaiofficial.com</a>.</p>
     </div>
   </main>
 
@@ -216,9 +216,9 @@
       var email = data && data.email ? data.email : "the email you provided";
       title.textContent = first ? ("Got it. Thanks, " + first + ".") : "Got it. Thanks.";
       if (data && data.checked) {
-        body.innerHTML = "ApexX AI's assistant will call you at <strong>" + escapeHtml(phone) + "</strong> within a few minutes, during 8am–9pm your local time. To hear it answer now, call <a href=\"tel:+12055189544\">(205) 518-9544</a>. Say \"stop\" on any call or reply STOP to any text to opt out.";
+        body.innerHTML = "ApexX AI's assistant will call you at <strong>" + escapeHtml(phone) + "</strong> within a few minutes, during 8am–9pm your local time. To hear it answer now, call <a href=\"tel:+19378218963\">(937) 821-8963</a>. Say \"stop\" on any call or reply STOP to any text to opt out.";
       } else {
-        body.innerHTML = "We'll email you at <strong>" + escapeHtml(email) + "</strong>. No AI call goes out because call/text consent was not checked. To hear the receptionist now, call <a href=\"tel:+12055189544\">(205) 518-9544</a>. Say \"stop\" on any call or reply STOP to any text to opt out.";
+        body.innerHTML = "We'll email you at <strong>" + escapeHtml(email) + "</strong>. No AI call goes out because call/text consent was not checked. To hear the receptionist now, call <a href=\"tel:+19378218963\">(937) 821-8963</a>. Say \"stop\" on any call or reply STOP to any text to opt out.";
       }
     }
 
@@ -247,7 +247,7 @@
         .then(function (r) { if (!r.ok) throw new Error(r.status); location.href = "/consent?submitted=1"; })
         .catch(function () {
           if (btn) { btn.disabled = false; }
-          alert("Sorry, we couldn't submit the form just now. Please call (205) 518-9544 and we'll set you up right away.");
+          alert("Sorry, we couldn't submit the form just now. Please call (937) 821-8963 and we'll set you up right away.");
         });
     });
   })();
