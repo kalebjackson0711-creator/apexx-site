@@ -4,7 +4,7 @@ var CONFIG=Object.assign({
   bundleLabel:"Get the Bundle", bundleUrl:"https://buy.stripe.com/aFa8wO64sdPJ9wW6Rw7N602",
   audioBase:null,      // e.g. "/demo-widget/audio/"; default = "audio/" next to widget.js
   cssHref:null,        // default = widget.css next to widget.js
-  phoneDisplay:"(937) 821-8963", phoneTel:"tel:+19378218963",
+  phoneDisplay:"(205) 518-9544", phoneTel:"tel:+12055189544",
   siteUrl:"https://apexxaiofficial.com", defaultNiche:"hvac"
 },window.APEXX_DEMO_CONFIG||{});
 var LABELS={"hvac":"HVAC","plumbing":"Plumbing","roofing":"Roofing","dental":"Dental","auto-repair":"Auto Repair","med-spa":"Med Spa","veterinary":"Veterinary","pest":"Pest Control","legal":"Legal","chiro":"Chiropractic"};
