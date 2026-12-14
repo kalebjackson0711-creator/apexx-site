@@ -1,271 +1,261 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#070a3a">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
 <title>TRC Roofing &amp; Construction | Greensboro, NC</title>
-<meta name="description" content="Commercial roofing in Greensboro, NC">
-<link rel="preload" as="image" href="img/hero.webp">
-<style>:root{--primary:#1b1fa0;--primary-2:#2f35c7;--accent:#9fd11a;--on-accent:#0b0d33;--dark:#070a3a;--ink:#12143a;--muted:#575b7a;--bg:#f6f7fb;--bg-2:#eceef8;}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;overflow-x:hidden}
-img{max-width:100%;display:block}
-a{color:inherit}
-.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-.skip{position:absolute;left:-999px}
-/* header */
-.hdr{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .35s,box-shadow .35s,backdrop-filter .35s}
-.hdr.solid{background:color-mix(in srgb,var(--dark) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 30px rgba(0,0,0,.25)}
-.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:76px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;font-weight:800;letter-spacing:-.01em;font-size:1.15rem}
-.logo img{height:52px;width:auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
-.logo .mark{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--accent);color:var(--dark)}
-.nav{display:flex;gap:26px;align-items:center}
-.nav a{color:rgba(255,255,255,.86);text-decoration:none;font-weight:600;font-size:.95rem;position:relative}
-.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:2px;background:var(--accent);transition:right .3s}
-.nav a:hover::after{right:0}
-.btn{--bg:var(--accent);--fg:var(--on-accent);display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;background:var(--bg);color:var(--fg);font-weight:800;text-decoration:none;letter-spacing:.01em;box-shadow:0 10px 30px color-mix(in srgb,var(--accent) 35%,transparent);transition:transform .25s,box-shadow .25s,filter .25s;border:0;white-space:nowrap}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.05);box-shadow:0 16px 36px color-mix(in srgb,var(--accent) 45%,transparent)}
-.btn .ic{width:20px;height:20px}
-.btn.ghost{--bg:rgba(255,255,255,.08);--fg:#fff;box-shadow:none;border:1.5px solid rgba(255,255,255,.45);backdrop-filter:blur(6px)}
-.btn.ghost:hover{background:rgba(255,255,255,.16)}
-.btn.dark{--bg:var(--primary);--fg:#fff}
-/* hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--dark)}
-.hero .bg{position:absolute;inset:-6% 0;background-size:cover;background-position:var(--hero-pos,center);transform:scale(1.06);animation:kb 18s ease-in-out infinite alternate;will-change:transform}
-@keyframes kb{from{transform:scale(1.06) translate3d(0,0,0)}to{transform:scale(1.14) translate3d(-1.5%,-1%,0)}}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--dark) 94%,transparent) 0%,color-mix(in srgb,var(--dark) 78%,transparent) 45%,color-mix(in srgb,var(--dark) 18%,transparent) 100%),linear-gradient(0deg,var(--dark) 0%,transparent 35%)}
-.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:140px 0 90px}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(6px)}
-.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 30%,transparent)}
-.hero h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.035em;margin:22px 0 18px;font-weight:900}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hero p.lead{font-size:clamp(1.05rem,1.6vw,1.3rem);color:rgba(255,255,255,.86);max-width:600px;margin:0 0 30px}
-.cta-row{display:flex;flex-wrap:wrap;gap:14px}
-.hero-card{justify-self:end;width:min(380px,100%);border-radius:26px;padding:14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 30px 80px rgba(0,0,0,.35)}
-.hero-card img{border-radius:18px;width:100%;aspect-ratio:4/5;object-fit:cover}
-.hero-card.contain img{object-fit:contain;aspect-ratio:auto;background:transparent}
-.hero-card .meta{display:flex;justify-content:space-between;align-items:center;padding:14px 8px 4px;gap:10px}
-.hero-card .meta b{font-size:1.05rem}
-.hero-card .meta span{font-size:.85rem;color:rgba(255,255,255,.75)}
-.hero-in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
-.hero-in.d1{animation-delay:.1s}.hero-in.d2{animation-delay:.22s}.hero-in.d3{animation-delay:.34s}.hero-in.d4{animation-delay:.5s}
-@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-/* trust bar */
-.trust{position:relative;z-index:3;margin-top:-56px}
-.trust .bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0;background:#fff;border-radius:22px;box-shadow:0 24px 60px rgba(10,15,30,.14);overflow:hidden;border:1px solid rgba(10,15,30,.06)}
-.trust .t{display:flex;align-items:center;gap:14px;padding:22px 22px;border-right:1px solid rgba(10,15,30,.07)}
-.trust .t:last-child{border-right:0}
-.trust .t .icw{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--primary) 10%,#fff);color:var(--primary)}
-.trust .t .ic{width:24px;height:24px}
-.trust .t b{display:block;font-size:1.05rem;line-height:1.2}
-.trust .t span{font-size:.86rem;color:var(--muted)}
-.trust .stars{color:#f5b400;display:inline-flex;gap:1px;vertical-align:-2px}
-.st{width:15px;height:15px}
-/* sections */
-section{padding:100px 0}
-.kicker{display:inline-block;color:var(--primary);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin-bottom:12px}
-.kicker::before{content:"";display:inline-block;width:28px;height:3px;background:var(--accent);vertical-align:middle;margin-right:10px;border-radius:3px}
-h2{font-size:clamp(2rem,4vw,3rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 16px;font-weight:900;color:var(--ink)}
-.sub{color:var(--muted);font-size:1.08rem;max-width:640px;margin:0}
-.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:44px;flex-wrap:wrap}
-/* services */
-.svc{background:var(--bg)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{position:relative;background:#fff;border:1px solid rgba(10,15,30,.07);border-radius:22px;padding:30px 26px;transition:transform .35s,box-shadow .35s,border-color .35s;overflow:hidden}
-.card::before{content:"";position:absolute;inset:auto 0 0 0;height:4px;background:linear-gradient(90deg,var(--primary),var(--accent));transform:scaleX(0);transform-origin:left;transition:transform .4s}
-.card:hover{transform:translateY(-6px);box-shadow:0 26px 50px rgba(10,15,30,.12);border-color:transparent}
-.card:hover::before{transform:scaleX(1)}
-.card .icw{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;margin-bottom:20px;box-shadow:0 12px 24px color-mix(in srgb,var(--primary) 28%,transparent)}
-.card .ic{width:28px;height:28px}
-.card h3{margin:0 0 8px;font-size:1.2rem;letter-spacing:-.01em}
-.card p{margin:0;color:var(--muted)}
-/* why */
-.why{background:var(--dark);color:#fff;position:relative;overflow:hidden}
-.why::after{content:"";position:absolute;width:600px;height:600px;border-radius:50%;right:-200px;top:-200px;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 28%,transparent),transparent 65%)}
-.why h2{color:#fff}
-.why .sub{color:rgba(255,255,255,.75)}
-.why .kicker{color:var(--accent)}
-.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1}
-.why-media{position:relative}
-.why-media img.main{border-radius:26px;width:100%;aspect-ratio:4/4.4;object-fit:cover;box-shadow:0 30px 70px rgba(0,0,0,.45)}
-.why-media.contain img.main{object-fit:contain;background:transparent;box-shadow:none;aspect-ratio:auto}
-.why-media .float{position:absolute;left:-24px;bottom:28px;background:#fff;color:var(--ink);border-radius:18px;padding:16px 20px;display:flex;gap:14px;align-items:center;box-shadow:0 20px 40px rgba(0,0,0,.3)}
-.why-media .float b{font-size:1.6rem;letter-spacing:-.02em;display:block;line-height:1}
-.why-media .float span{font-size:.85rem;color:var(--muted)}
-.why-list{display:grid;gap:16px;margin-top:28px}
-.why-item{display:flex;gap:16px;padding:18px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08)}
-.why-item .icw{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--accent);color:var(--on-accent)}
-.why-item h3{margin:0 0 4px;font-size:1.08rem}
-.why-item p{margin:0;color:rgba(255,255,255,.72);font-size:.96rem}
-/* areas */
-.areas{background:var(--bg-2)}
-.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
-.mapbox{position:relative;border-radius:28px;background:linear-gradient(145deg,var(--primary),var(--dark));min-height:420px;overflow:hidden;box-shadow:0 30px 60px rgba(10,15,30,.2)}
-.mapbox svg.roads{position:absolute;inset:0;width:100%;height:100%;opacity:.35}
-.pin{position:absolute;display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-100%);color:#fff;font-weight:700;font-size:.85rem;text-shadow:0 2px 6px rgba(0,0,0,.5)}
-.pin .p{width:18px;height:18px;border-radius:50% 50% 50% 0;background:var(--accent);transform:rotate(-45deg);box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 30%,transparent);margin-top:6px}
-.pin.main .p{width:24px;height:24px;animation:pulse 2.2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 55%,transparent)}100%{box-shadow:0 0 0 22px transparent}}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding:0;list-style:none}
-.chips li{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid rgba(10,15,30,.08);padding:10px 16px;border-radius:999px;font-weight:600;box-shadow:0 4px 14px rgba(10,15,30,.05)}
-.chips li .ic{width:16px;height:16px;color:var(--primary)}
-/* gallery */
-.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:16px}
-.gal figure{margin:0;border-radius:20px;overflow:hidden;position:relative;background:#111}
-.gal figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.gal figure:hover img{transform:scale(1.07)}
-.gal figure figcaption{position:absolute;left:14px;bottom:12px;color:#fff;font-weight:700;font-size:.9rem;text-shadow:0 2px 10px rgba(0,0,0,.7)}
-.gal .wide{grid-column:span 2;grid-row:span 2}
-.gal .tall{grid-row:span 2}
-.gal .contain{background:linear-gradient(145deg,#fff,var(--bg-2))}
-.gal .contain img{object-fit:contain;padding:14px}
-.gal-note{margin-top:14px;color:var(--muted);font-size:.85rem}
-/* reviews */
-.rev{background:var(--bg-2)}
-.rev-top{display:grid;grid-template-columns:320px 1fr;gap:30px;align-items:stretch}
-.score{background:linear-gradient(150deg,var(--primary),var(--dark));color:#fff;border-radius:26px;padding:34px 30px;display:flex;flex-direction:column;justify-content:center;gap:10px;box-shadow:0 24px 50px rgba(10,15,30,.2)}
-.score .big{font-size:4.6rem;font-weight:900;line-height:1;letter-spacing:-.04em}
-.score .stars{color:#f5b400;display:flex;gap:3px}
-.score .stars .st{width:24px;height:24px}
-.score .g{display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.85);font-weight:600}
-.gg{width:20px;height:20px;background:#fff;border-radius:50%;padding:2px}
-.rev-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.rc{background:#fff;border-radius:22px;padding:24px;border:1px solid rgba(10,15,30,.06);box-shadow:0 10px 30px rgba(10,15,30,.05);display:flex;flex-direction:column;gap:12px}
-.rc .stars{color:#f5b400;display:flex;gap:2px}
-.rc q{quotes:"\201C" "\201D";font-size:1rem;color:#263044;white-space:pre-line}
-.rc .who{display:flex;align-items:center;gap:12px;margin-top:auto}
-.rc .av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;font-weight:800}
-.rc .who b{display:block;line-height:1.2}
-.rc .who span{font-size:.82rem;color:var(--muted);display:flex;align-items:center;gap:5px}
-.rc .who .gg{width:15px;height:15px;padding:0;background:none}
-/* faq */
-.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px}
-details{background:#fff;border:1px solid rgba(10,15,30,.08);border-radius:18px;margin-bottom:12px;overflow:hidden;transition:box-shadow .3s}
-details[open]{box-shadow:0 16px 36px rgba(10,15,30,.08)}
-summary{cursor:pointer;list-style:none;padding:20px 22px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary .pl{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--primary) 10%,#fff);color:var(--primary);transition:transform .3s;font-size:1.3rem;line-height:1}
-details[open] summary .pl{transform:rotate(45deg);background:var(--accent);color:var(--on-accent)}
-details .ans{padding:0 22px 20px;color:var(--muted)}
-/* cta band */
-.band{position:relative;overflow:hidden;color:#fff;background:var(--dark)}
-.band .bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.35}
-.band .shade{position:absolute;inset:0;background:linear-gradient(90deg,var(--dark),color-mix(in srgb,var(--primary) 70%,transparent))}
-.band .wrap{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding:80px 0}
-.band h2{color:#fff;margin:0 0 10px}
-.band p{margin:0;color:rgba(255,255,255,.82);font-size:1.1rem}
-.band .btn{font-size:1.15rem;padding:18px 30px}
-/* footer */
-footer{background:#070a12;color:rgba(255,255,255,.7);padding:50px 0 40px;font-size:.95rem}
-.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
-footer h4{color:#fff;margin:0 0 12px;font-size:1rem}
-footer a{color:rgba(255,255,255,.8)}
-.preview-note{margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:.85rem;text-align:center}
-/* mobile call bar */
-.mbar{display:none}
-/* reveal */
-.rv{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-.rv.s1{transition-delay:.08s}.rv.s2{transition-delay:.16s}.rv.s3{transition-delay:.24s}.rv.s4{transition-delay:.32s}.rv.s5{transition-delay:.4s}
-
-svg.ic{width:24px;height:24px}
-.hero-card .meta .ic{width:44px;height:44px;padding:10px;border-radius:50%;background:var(--accent);color:var(--on-accent);flex:none}
-.hero-card.contain{background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.06))}
-.logo span{line-height:1.1}
-.score{justify-content:flex-start;position:sticky;top:110px;align-self:start;min-height:300px;justify-content:center}
-.rev-cards{grid-template-columns:1fr 1fr;align-items:start}
-@media (max-width:980px){.score{position:static;min-height:0}.rev-top{grid-template-columns:1fr}}
-@media (max-width:640px){
- .logo img + span{display:none}
- .mbar{transform:translateY(140%);transition:transform .35s;pointer-events:none}.mbar.show{transform:none;pointer-events:auto}
- .logo{font-size:1rem;gap:8px}.logo img{height:40px;max-width:120px}
- .hdr .btn{padding:10px 13px;font-size:.88rem}
- .hdr .wrap{gap:10px}
- .hero h1{font-size:clamp(2.2rem,10vw,3rem)}
- .hero-card{width:100%}
- .trust .t b,.trust .t span{white-space:normal}
-}
-
-
-.menu{background:var(--bg-2)}
-.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
-.mcat{background:#fff;border-radius:22px;padding:26px 26px 14px;border:1px solid rgba(10,15,30,.07);box-shadow:0 10px 30px rgba(10,15,30,.05)}
-.mcat h3{margin:0 0 10px;font-size:1.25rem;color:var(--primary);display:flex;align-items:center;gap:10px}
-.mcat h3::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--accent),transparent)}
-.mcat ul{list-style:none;margin:0;padding:0}
-.mcat li{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px dashed rgba(10,15,30,.12)}
-.mcat li:last-child{border-bottom:0}
-.mi b{display:block;line-height:1.3}.md{display:block;color:var(--muted);font-size:.88rem;margin-top:2px}
-.mp{font-weight:800;color:var(--primary);white-space:nowrap}
-.menu-img{margin-top:26px;border-radius:24px;width:100%;max-height:420px;object-fit:cover}
-@media (max-width:980px){.mgrid{grid-template-columns:1fr}}
-
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.hero .bg{animation:none}.hero-in{animation:none}.pin.main .p{animation:none}}
-@media (max-width:980px){
- .nav{display:none}
- .hero .wrap{grid-template-columns:1fr;padding:120px 0 110px}
- .hero-card{justify-self:start;width:min(420px,100%)}
- .grid{grid-template-columns:repeat(2,1fr)}
- .why-grid,.area-grid,.faq-grid,.rev-top{grid-template-columns:1fr}
- .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:180px}
- .fgrid{grid-template-columns:1fr}
-}
-@media (max-width:640px){
- section{padding:72px 0}
- .wrap{width:calc(100% - 32px)}
- .hdr .wrap{height:66px}.logo img{height:44px}
- .hdr .btn{padding:10px 14px;font-size:.9rem}
- .grid{grid-template-columns:1fr}
- .rev-cards{grid-template-columns:1fr}
- .trust .bar{grid-template-columns:1fr 1fr}
- .trust .t{padding:16px 14px;border-bottom:1px solid rgba(10,15,30,.06)}
- .trust .t:nth-child(2n){border-right:0}
- .why-media .float{left:10px}
- .gal{grid-auto-rows:150px}
- .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:10px}
- .mbar a{flex:1;justify-content:center;padding:16px;border-radius:16px;font-size:1.05rem}
- body{padding-bottom:84px}
- footer{padding-bottom:30px}
-}
-.logo img{background:#fff;border-radius:10px;padding:4px 10px;height:46px;filter:none}</style></head><body>
-<!-- Website preview built by ApexX AI for TRC Roofing &amp; Construction. Unofficial preview. -->
-<header class="hdr"><div class="wrap"><a class="logo" href="#top"><img src="img/logo.webp" alt="TRC Roofing &amp; Construction logo"><span>TRC Roofing &amp; Construction</span></a><nav class="nav"><a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Service area</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav><a class="btn" href="tel:+13363272509"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>(336) 327-2509</span></a></div></header>
-<main id="top">
-<section class="hero"><div class="bg" style="background-image:url('img/hero.webp')" role="img" aria-label="A commercial flat roof with skylights"></div><div class="shade"></div>
-<div class="wrap"><div>
-<span class="eyebrow hero-in"><span class="dot"></span>Greensboro, NC · Serving NC and VA</span>
-<h1 class="hero-in d1">Commercial and industrial roofing, <em>built around your business.</em></h1>
-<p class="lead hero-in d2">Roof installations, repairs and maintenance for businesses in North Carolina and Virginia. Serving North Carolina since 2005.</p>
-<div class="cta-row hero-in d3"><a class="btn" href="tel:+13363272509"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call (336) 327-2509</a><a class="btn ghost" href="#services">See services</a></div>
-</div><div class="hero-card hero-in d3"><img src="img/worker.webp" alt="A roofer installing shingles"><div class="meta"><div><b>TRC Roofing &amp; Construction</b><br><span>Greensboro, NC</span></div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div></div></div></section>
-<div class="trust"><div class="wrap"><div class="bar rv"><div class="t"><div class="icw"><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg></div><div><b>4.4 <span class="stars" aria-label="4.4 out of 5 stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span></b><span>42 Google reviews</span></div></div><div class="t"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Since 2005</b><span>Serving North Carolina</span></div></div><div class="t"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16"/><path d="M15 9h4a1 1 0 0 1 1 1v11"/><path d="M8 8h3M8 12h3M8 16h3"/></svg></div><div><b>Commercial &amp; industrial</b><span>Roof installs and repairs</span></div></div><div class="t"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>NC and Virginia</b><span>Based in Greensboro</span></div></div></div></div></div>
-
-<section class="svc" id="services"><div class="wrap"><div class="head rv"><div><span class="kicker">Services</span><h2>Roofing for businesses</h2><p class="sub">What TRC Roofing &amp; Construction handles, from its own website.</p></div><a class="btn dark" href="tel:+13363272509"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>(336) 327-2509</a></div><div class="grid"><article class="card rv s1"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16"/><path d="M15 9h4a1 1 0 0 1 1 1v11"/><path d="M8 8h3M8 12h3M8 16h3"/></svg></div><h3>Commercial &amp; industrial roofing</h3><p>Installs planned so they don&#x27;t interfere with your business&#x27;s daily operations.</p></article><article class="card rv s2"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Preventive maintenance &amp; repairs</h3><p>Services that help prevent damage on existing roofs, plus fast-turnaround repairs.</p></article><article class="card rv s3"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></div><h3>Inspection &amp; analysis</h3><p>Roof inspections to make sure your roof is properly inspected and maintained.</p></article><article class="card rv s1"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12 12 4l10 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg></div><h3>Roof types we work on</h3><p>Thermoplastic roofing, built-up roofing, asphalt shingle roofs and industrial roofing.</p></article></div></div></section>
-<section class="why" id="why"><div class="wrap why-grid"><div class="why-media rv"><img class="main" src="img/s7.webp" alt="Commercial roof" loading="lazy"><div class="float"><div><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg></div><div><b>4.4 ★</b><span>42 Google reviews</span></div></div></div><div class="rv s1"><span class="kicker">Why TRC Roofing &amp; Construction</span><h2>A roofing partner since 2005</h2><p class="sub">TRC Roofing &amp; Construction is located in Greensboro, NC, and serves clients in North Carolina and Virginia. The company specializes in commercial and industrial roof installations, repairs and maintenance.</p><div class="why-list"><div class="why-item rv s1"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3>Serving NC since 2005</h3><p>Commercial and industrial roofing specialists.</p></div></div><div class="why-item rv s2"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><div><h3>Planned around your operations</h3><p>Installs planned so they don&#x27;t interfere with daily business.</p></div></div><div class="why-item rv s3"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></div><div><h3>Inspection and maintenance</h3><p>Help prevent damage before it starts.</p></div></div><div class="why-item rv s4"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><div><h3>Call for a roof check</h3><p>(336) 327-2509</p></div></div></div></div></div></section>
-<section class="areas" id="areas"><div class="wrap area-grid">
-<div class="mapbox rv"><svg class="roads" viewBox="0 0 600 420" preserveAspectRatio="none" aria-hidden="true"><g stroke="#fff" stroke-width="2" fill="none"><path d="M-20 300 C120 260 180 340 320 280 S520 200 640 240"/><path d="M80 -20 C120 120 60 240 160 440"/><path d="M-20 120 C160 140 300 60 420 140 S560 220 640 160"/><path d="M420 -20 C400 120 480 260 440 440"/><path d="M-20 380 C200 360 360 420 640 340"/></g><g stroke="#fff" stroke-width="1" opacity=".5"><path d="M0 60h600M0 200h600M0 340h600M200 0v420M330 0v420M520 0v420"/></g></svg><div class="pin main" style="left:50%;top:50%"><span>Greensboro</span><span class="p"></span></div></div>
-<div class="rv s1"><span class="kicker">Service area</span><h2>Serving North Carolina and Virginia</h2><p class="sub">Based in Greensboro, NC.</p><ul class="chips"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Greensboro, NC</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>North Carolina</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Virginia</li></ul></div>
+<meta name="description" content="TRC Roofing &amp; Construction installs, repairs and maintains commercial and industrial roofs in North Carolina and Virginia from Greensboro.">
+<link rel="canonical" href="https://apexxaiofficial.com/preview/trc-industrial-roofing/">
+<meta name="theme-color" content="#15172b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TRC Roofing &amp; Construction">
+<meta property="og:title" content="TRC Roofing &amp; Construction: your new website preview">
+<meta property="og:description" content="4.4 stars, 42 reviews. Commercial and industrial roof installs, repairs and maintenance in NC and VA since 2005.">
+<meta property="og:url" content="https://apexxaiofficial.com/preview/trc-industrial-roofing/">
+<meta property="og:image" content="https://apexxaiofficial.com/preview/trc-industrial-roofing/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TRC Roofing &amp; Construction: commercial roofs that keep the business running">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TRC Roofing &amp; Construction: your new website preview">
+<meta name="twitter:description" content="4.4 stars, 42 reviews. Commercial and industrial roof installs, repairs and maintenance in NC and VA since 2005.">
+<meta name="twitter:image" content="https://apexxaiofficial.com/preview/trc-industrial-roofing/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0}img{display:block;max-width:100%;height:auto}iframe{border:0;display:block;width:100%}a{color:inherit}
+h1,h2,h3,p,figure,blockquote,ul,ol{margin:0;padding:0}ul,ol{list-style:none}[id]{scroll-margin-top:84px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.md{display:none}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:12px;z-index:99}.skip:focus{left:8px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}
+.bar.on{transform:none;visibility:visible}@media(min-width:861px){.bar{display:none}}@media(max-width:860px){body{padding-bottom:76px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:root{--blue:#1b1fa0;--lime:#9fd11a;--graph:#15172b;--ink:#171927;--muted:#53576b;--paper:#f3f4f7;--rule:#cfd2e0;--focus:#5f8500}
+html{background:#fff}body{background:#0d0e1c;color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+main{background:var(--paper)}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;font-weight:700;line-height:1.04;letter-spacing:-.03em}
+h2{font-size:clamp(2rem,4.8vw,3.5rem);margin-bottom:36px}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}section{padding:clamp(60px,8vw,112px) 0}
+.tag{font:500 12px/1.4 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);display:block;margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:8px 22px;font:700 16px/1.3 "Space Grotesk",sans-serif;text-decoration:none;text-align:center;border:2px solid transparent;transition:transform .2s,background .2s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:3px 3px 0 currentColor}
+.lime{background:var(--lime);color:#0b0d33}.out{border-color:currentColor}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:3px solid var(--blue)}
+header .w{display:flex;align-items:center;gap:20px;height:74px}
+.logo{display:flex;align-items:center;min-height:56px}.logo img{width:132px}
+nav{display:none;margin-left:auto;gap:24px;font:500 13px "IBM Plex Mono",monospace;text-transform:uppercase}nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{color:var(--blue)}
+header .call{margin-left:auto;min-height:46px;padding:4px 12px;font-size:15px;background:var(--blue);color:#fff;white-space:nowrap}
+@media(min-width:980px){nav{display:flex}header .call{margin-left:0}.logo img{width:156px}}
+#hero{padding:0;background-color:var(--graph);color:#fff;position:relative;
+background-image:linear-gradient(#7d86ff22 1px,transparent 1px),linear-gradient(90deg,#7d86ff22 1px,transparent 1px),linear-gradient(#7d86ff12 1px,transparent 1px),linear-gradient(90deg,#7d86ff12 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+@media(prefers-reduced-motion:no-preference){#hero{animation:grid 1.6s ease-out backwards}.photo img{animation:pan 1.6s ease-out backwards}}
+@keyframes grid{from{background-size:240px 240px,240px 240px,48px 48px,48px 48px}}@keyframes pan{from{transform:scale(1.15)}}
+.hg{display:grid;gap:36px;max-width:1240px;margin:0 auto;padding:48px 20px 56px}
+@media(min-width:900px){.hg{grid-template-columns:3fr 2fr;align-items:center;min-height:calc(100vh - 77px);padding:56px 20px}}
+h1{font-size:clamp(2.6rem,6.2vw,5rem)}h1 em{font-style:normal;color:var(--lime)}
+#hero .tag{color:var(--lime)}#hero p.sub{color:#c9ccec;max-width:520px;margin:22px 0 28px;font-size:1.1rem}
+.acts{display:flex;flex-wrap:wrap;gap:12px}@media(max-width:480px){.btn{font-size:14px;padding:8px 14px}.spec dd{font-size:1.2rem}}
+.photo{position:relative;margin:12px}.photo .f{overflow:hidden}.photo img{width:100%;height:300px;object-fit:cover;object-position:52% 50%}
+@media(min-width:900px){.photo img{height:470px}}
+.photo i{position:absolute;width:44px;height:44px;border:5px solid var(--lime)}
+.photo i:nth-of-type(1){top:-12px;left:-12px;border-width:5px 0 0 5px}.photo i:nth-of-type(2){top:-12px;right:-12px;border-width:5px 5px 0 0}
+.spec{display:grid;grid-template-columns:1fr 1fr;border:1px solid #7d86ff55;border-width:1px 0 0 1px;margin-top:14px;background:#15172bee}
+.spec div{border:1px solid #7d86ff55;border-width:0 1px 1px 0;padding:14px}.spec dt{font:500 11px "IBM Plex Mono",monospace;color:#9aa1d8;text-transform:uppercase;letter-spacing:.1em}
+.spec dd{margin:2px 0 0;font:700 1.5rem "Space Grotesk",sans-serif}
+.trust{padding:0;background:var(--blue);color:#fff}.trust ul{display:grid;max-width:1240px;margin:0 auto}
+.trust li{padding:18px 20px;border-bottom:1px solid #ffffff2e}.trust b{font:700 1.15rem "Space Grotesk",sans-serif;display:block}.trust span{font-size:14px;color:#d7d9ff}
+@media(min-width:760px){.trust ul{grid-template-columns:repeat(3,1fr)}.trust li{border:0;border-left:4px solid var(--lime);margin:18px 0;padding:2px 20px}}
+.pains{display:grid;gap:2px;background:var(--rule);border:2px solid var(--rule)}
+.pains article{background:#fff;padding:30px}.pains h3{font-size:1.45rem;margin-bottom:22px}.pains p{color:var(--muted);border-top:2px dashed var(--rule);padding-top:16px}
+.pains p b{display:block;font:500 12px "IBM Plex Mono",monospace;color:var(--blue);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px}
+@media(min-width:860px){.pains{grid-template-columns:repeat(3,1fr)}}
+.svc{background:#fff}.sheets{display:grid;gap:18px}
+.sheet{border:2px solid var(--ink);display:grid;background:#fff;transition:box-shadow .2s,transform .2s}
+.sheet:hover{box-shadow:10px 10px 0 var(--lime);transform:translate(-4px,-4px)}
+.sheet .n{background:var(--ink);color:var(--lime);font:700 2.6rem "Space Grotesk",sans-serif;padding:14px 22px;display:flex;justify-content:space-between;align-items:center}
+.n small{font:500 11px "IBM Plex Mono",monospace;color:#c3c6e8;letter-spacing:.14em}
+.sheet div:last-child{padding:22px}.sheet h3{font-size:1.4rem;margin-bottom:8px}.sheet p{color:var(--muted)}
+@media(min-width:860px){.sheets{grid-template-columns:1fr 1fr}}
+table{width:100%;border-collapse:collapse;background:#fff;border:2px solid var(--ink)}
+th,td{text-align:left;padding:18px 16px;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{background:var(--blue);color:#fff;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
+tbody th{font:700 1.1rem "Space Grotesk",sans-serif;width:34%}td{color:var(--muted)}
+@media(max-width:600px){thead{position:absolute;left:-9999px}tbody th,td{display:block;width:100%;border:0;padding:6px 16px}tbody th{padding-top:18px}tbody tr{display:block;border-bottom:1px solid var(--rule);padding-bottom:12px}}
+.proc{background:var(--graph);color:#fff}.proc .tag{color:var(--lime)}
+.tl{display:grid;gap:30px;position:relative}
+.tl li{position:relative;padding-left:44px}.tl li::before{content:"";position:absolute;left:4px;top:4px;width:16px;height:16px;background:var(--lime);transform:rotate(45deg)}
+.tl li::after{content:"";position:absolute;left:12px;top:30px;bottom:-30px;width:2px;background:#7d86ff66}.tl li:last-child::after{display:none}
+.tl h3{font-size:1.4rem;margin-bottom:6px}.tl p{color:#bfc3e6;font-size:15px}
+@media(min-width:900px){.tl{grid-template-columns:repeat(4,1fr);gap:26px}.tl li{padding:48px 0 0}.tl li::before{top:0;left:3px}.tl li::after{left:30px;right:-18px;top:11px;bottom:auto;width:auto;height:2px}}
+.gal{overflow:hidden}.strip{display:flex;gap:16px;overflow-x:auto;padding:0 max(20px,calc((100% - 1200px)/2)) 18px;scrollbar-width:thin}
+.strip figure{flex:0 0 min(80vw,460px);position:relative;overflow:hidden;background:#000}.strip img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+.strip figure:hover img{transform:scale(1.06)}
+figcaption.cap{position:absolute;left:0;bottom:0;background:var(--ink);color:#fff;font:500 12px "IBM Plex Mono",monospace;padding:9px 14px;text-transform:uppercase;letter-spacing:.08em}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.why{background:#fff}.why .w{display:grid;gap:36px}.why img{width:100%;aspect-ratio:4/3;object-fit:cover;border-right:12px solid var(--lime);border-bottom:12px solid var(--lime)}
+.why ul{display:grid;gap:0;margin-top:22px}.why li{border-top:1px solid var(--rule);padding:16px 0}.why li b{display:block;font:700 1.1rem "Space Grotesk",sans-serif}.why li span{color:var(--muted);font-size:15px}
+@media(min-width:900px){.why .w{grid-template-columns:1fr 1fr;align-items:center}}
+.rv{display:grid;gap:18px}.rv figure{background:#fff;border-top:6px solid var(--blue);padding:26px}.rv blockquote{margin:10px 0 16px;white-space:pre-line}
+.stars{color:#5f8500;letter-spacing:3px}.rv figcaption b{display:block}.rv figcaption span{font:500 12px "IBM Plex Mono",monospace;color:var(--muted);text-transform:uppercase}
+@media(min-width:860px){.rv{grid-template-columns:1fr 1fr}}
+.pull{background:var(--blue);color:#fff}.pull p{font:500 clamp(1.7rem,4vw,3.2rem)/1.2 "Space Grotesk",sans-serif;max-width:980px;border-left:10px solid var(--lime);padding-left:26px;letter-spacing:-.02em}
+.pull span{display:block;margin-top:22px;padding-left:36px;font:500 13px "IBM Plex Mono",monospace;text-transform:uppercase}
+.cov{display:grid;border:2px solid var(--ink);background:#fff}.cov .map iframe{height:440px}.cov .info{padding:28px;display:grid;gap:18px;align-content:center}
+.info div{border-top:2px solid var(--ink);padding-top:12px}.info b{font:700 1.8rem "Space Grotesk",sans-serif;display:block}
+@media(min-width:900px){.cov{grid-template-columns:2fr 1fr}}
+.faq .w{display:grid;gap:10px}@media(min-width:900px){.faq .w{grid-template-columns:1fr 2fr;gap:60px}}
+details{border:2px solid var(--ink);background:#fff;margin-bottom:10px}summary{cursor:pointer;min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;font:700 1.1rem "Space Grotesk",sans-serif;list-style:none}
+summary::after{content:"[+]";font-family:"IBM Plex Mono",monospace;color:var(--blue)}details[open] summary::after{content:"[–]"}details p{padding:0 18px 18px;color:var(--muted)}
+#final{background:var(--lime);color:#0b0d33;background-image:linear-gradient(#0b0d3318 1px,transparent 1px),linear-gradient(90deg,#0b0d3318 1px,transparent 1px);background-size:32px 32px}
+#final h2{max-width:820px;margin-bottom:14px}#final p{margin-bottom:28px;font-size:1.15rem}#final .btn:first-child{background:#0b0d33;color:#fff}
+footer{background:#0d0e1c;color:#b9bcd9;padding:52px 0 36px;font-size:14px}footer .w{display:grid;gap:22px}footer b{display:block;color:#fff;font:700 1.05rem "Space Grotesk",sans-serif;margin-bottom:6px}
+footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--lime);font-weight:600}.fine{grid-column:1/-1;border-top:1px solid #ffffff22;padding-top:20px;font-size:13px}
+@media(min-width:800px){footer .w{grid-template-columns:2fr 1fr 1fr}}
+.bar{background:var(--graph);border-top:3px solid var(--lime)}.bar a{width:100%}
+.m [data-r]{opacity:0;transform:translateX(-30px);transition:opacity .6s,transform .6s}.m [data-r].in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<a class="skip" href="#services">Skip to content</a>
+<header><div class="w">
+<a class="logo" href="#hero"><img src="img/logo.webp" width="520" height="175" alt="TRC Roofing &amp; Construction logo"></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#projects">Projects</a><a href="#reviews">Reviews</a><a href="#coverage">Coverage</a></nav>
+<a class="btn call" href="tel:+13363272509">(336) 327-2509</a>
+</div></header>
+<main>
+<section id="hero"><div class="hg">
+<div>
+<span class="tag">TRC Roofing &amp; Construction · Greensboro, NC</span>
+<h1>Commercial roofs that keep the <em>business running.</em></h1>
+<p class="sub">Roof installations, repairs and maintenance for commercial and industrial buildings in North Carolina and Virginia.</p>
+<div class="acts"><a class="btn lime" href="tel:+13363272509">Request a roof inspection — call (336) 327-2509</a><a class="btn out" href="#services">View roof systems</a></div>
+</div>
+<div>
+<div class="photo"><div class="f"><img src="img/hero.webp" width="1600" height="583" alt="A commercial flat roof with skylights" fetchpriority="high"></div><i></i><i></i></div>
+<dl class="spec">
+<div><dt>Serving NC since</dt><dd>2005</dd></div>
+<div><dt>Coverage</dt><dd>NC &amp; VA</dd></div>
+<div><dt>Rating</dt><dd><span data-count="4.4">4.4</span>★ · <span data-count="42">42</span> reviews</dd></div>
+<div><dt>Hours daily</dt><dd>7 AM–7 PM</dd></div>
+</dl>
+</div>
 </div></section>
-<section id="gallery"><div class="wrap"><div class="head rv"><div><span class="kicker">Projects</span><h2>Recent roofing work</h2></div></div><div class="gal"><figure class="wide rv s1"><img src="img/s5.webp" alt="Roof detail" loading="lazy"></figure><figure class=" rv s2"><img src="img/s6.webp" alt="Membrane roof" loading="lazy"></figure><figure class=" rv s3"><img src="img/s7.webp" alt="Shingle roof" loading="lazy"></figure><figure class=" rv s4"><img src="img/s8.webp" alt="Roof with skylight" loading="lazy"></figure><figure class=" rv s1"><img src="img/g10.webp" alt="Roofer at work" loading="lazy"></figure></div><p class="gal-note">Photos from TRC&#x27;s own website and Google listing.</p></div></section>
-<section class="rev" id="reviews"><div class="wrap">
-<div class="head rv"><div><span class="kicker">Reviews</span><h2>What customers say on Google</h2></div></div>
-<div class="rev-top"><div class="score rv"><div class="big">4.4</div><div class="stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></div><div class="g"><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg> 42 Google reviews</div></div>
-<div class="rev-cards"><article class="rc rv s1"><div class="stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></div><q>I recently had the pleasure of working with TRC Roofing &amp; Construction in November 2024, and I cannot say enough good things about my experience! From the initial consultation to the completion of the roofing project, everything was handled …</q><div class="who"><div class="av">P</div><div><b>Portia Shipman</b><span><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg> Google review · a year ago</span></div></div></article><article class="rc rv s2"><div class="stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></div><q>Bill is a great stand up Guy. Been knowing him for years and He is always my go to guy for all my home improvement needs. Him and his company is very trustworthy and dependable. Whenever I call they are always there.</q><div class="who"><div class="av">K</div><div><b>Kevin Peguese</b><span><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg> Google review · 8 months ago</span></div></div></article><article class="rc rv s1"><div class="stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></div><q>I started using TRC a few years ago and I am never disappointed in the work performed!  I&#x27;m a property manager and have used their services several times.  William is always on time for every appointment and the job is started promptly. …</q><div class="who"><div class="av">J</div><div><b>Jan Scales</b><span><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg> Google review · a year ago</span></div></div></article><article class="rc rv s2"><div class="stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></div><q>I just had recent work done with TRC Roofing and Construction and I am extremely pleased with the entire experience. William, the owner, demonstrated professionalism from the beginning with the first phone call to when the project was …</q><div class="who"><div class="av">T</div><div><b>Tiffany N. Faison</b><span><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg> Google review · 2 years ago</span></div></div></article></div></div></div></section>
-<section id="faq"><div class="wrap faq-grid"><div class="rv"><span class="kicker">FAQ</span><h2>Questions, answered</h2><p class="sub">Don't see your question? Give TRC Roofing &amp; Construction a call at <a href="tel:+13363272509">(336) 327-2509</a>.</p></div><div><details class="rv s1" open><summary>Who do you serve?<span class="pl">+</span></summary><div class="ans">Businesses in North Carolina and Virginia.</div></details><details class="rv s2"><summary>What roof types do you work on?<span class="pl">+</span></summary><div class="ans">Thermoplastic roofing, built-up roofing, asphalt shingle roofs and industrial roofing.</div></details><details class="rv s3"><summary>How do I reach you?<span class="pl">+</span></summary><div class="ans">Call (336) 327-2509.</div></details></div></div></section>
-<section class="band"><div class="bg" style="background-image:url('img/hero.webp')"></div><div class="shade"></div><div class="wrap"><div class="rv"><h2>Need a roof inspected or repaired?</h2><p>Call TRC Roofing &amp; Construction.</p></div><a class="btn rv s1" href="tel:+13363272509"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call (336) 327-2509</a></div></section>
+<section class="trust" aria-label="At a glance"><ul>
+<li><b>Since 2005</b><span>Serving North Carolina</span></li>
+<li><b>Commercial &amp; industrial</b><span>Roof installs and repairs</span></li>
+<li><b>NC and Virginia</b><span>Based in Greensboro</span></li>
+</ul></section>
+<section><div class="w">
+<span class="tag">The problem</span><h2>A bad roof doesn't wait<br>for a slow week.</h2>
+<div class="pains">
+<article data-r><h3>“Water is coming in over the floor.”</h3><p><b>Our answer</b>Fast-turnaround repairs on existing roofs.</p></article>
+<article data-r><h3>“We can't shut the doors for a roof job.”</h3><p><b>Our answer</b>Installs planned so they don't interfere with daily operations.</p></article>
+<article data-r><h3>“I honestly don't know what shape the roof is in.”</h3><p><b>Our answer</b>Roof inspection and analysis, then preventive maintenance.</p></article>
+</div>
+</div></section>
+<section class="svc" id="services"><div class="w">
+<span class="tag">Spec sheets</span><h2>What we handle</h2>
+<div class="sheets">
+<article class="sheet" data-r><div class="n">01<small>INSTALL</small></div><div><h3>Commercial &amp; industrial roofing</h3><p>Installs planned so they don't interfere with your business's daily operations.</p></div></article>
+<article class="sheet" data-r><div class="n">02<small>MAINTAIN</small></div><div><h3>Preventive maintenance &amp; repairs</h3><p>Services that help prevent damage on existing roofs, plus fast-turnaround repairs.</p></div></article>
+<article class="sheet" data-r><div class="n">03<small>INSPECT</small></div><div><h3>Inspection &amp; analysis</h3><p>Roof inspections to make sure your roof is properly inspected and maintained.</p></div></article>
+<article class="sheet" data-r><div class="n">04<small>SYSTEMS</small></div><div><h3>Roof types we work on</h3><p>Thermoplastic roofing, built-up roofing, asphalt shingle roofs and industrial roofing.</p></div></article>
+</div>
+</div></section>
+<section><div class="w">
+<span class="tag">Roof systems</span><h2>Know your roof</h2>
+<table>
+<thead><tr><th scope="col">System</th><th scope="col">What it is</th></tr></thead>
+<tbody>
+<tr><th scope="row">Thermoplastic</th><td>A single-ply membrane with heat-welded seams, common on flat commercial roofs.</td></tr>
+<tr><th scope="row">Built-up (BUR)</th><td>Alternating layers of roofing felt and bitumen, often finished with gravel.</td></tr>
+<tr><th scope="row">Asphalt shingle</th><td>Overlapping shingles on a pitched roof.</td></tr>
+<tr><th scope="row">Industrial</th><td>Roofing for industrial buildings.</td></tr>
+</tbody>
+</table>
+</div></section>
+<section class="proc"><div class="w">
+<span class="tag">Process</span><h2>From first call to a roof that's looked after</h2>
+<ol class="tl">
+<li data-r><h3>Inspect</h3><p>Call (336) 327-2509 and ask for a roof inspection.</p></li>
+<li data-r><h3>Analyze</h3><p>The roof is assessed so you know what it needs.</p></li>
+<li data-r><h3>Repair or install</h3><p>The work is planned around your daily operations.</p></li>
+<li data-r><h3>Maintain</h3><p>Preventive maintenance helps head off new damage.</p></li>
+</ol>
+</div></section>
+<section class="gal" id="projects"><div class="w"><span class="tag">Projects</span><h2>Roofing work</h2></div>
+<div class="strip" tabindex="0" aria-label="Project photos">
+<figure><img src="img/s5.webp" width="417" height="300" alt="Flat roof with skylights and vents" loading="lazy"><figcaption class="cap">Flat roof · skylights</figcaption></figure>
+<figure><img src="img/s6.webp" width="417" height="300" alt="White membrane roof" loading="lazy"><figcaption class="cap">Membrane roof</figcaption></figure>
+<figure><img src="img/g10.webp" width="400" height="300" alt="Roofer laying roofing material" loading="lazy"><figcaption class="cap">Roofer at work</figcaption></figure>
+<figure><img src="img/s7.webp" width="417" height="300" alt="Shingle roof" loading="lazy"><figcaption class="cap">Shingle roof</figcaption></figure>
+<figure><img src="img/s8.webp" width="417" height="300" alt="Gravel roof with a skylight" loading="lazy"><figcaption class="cap">Gravel roof · skylight</figcaption></figure>
+<figure><img src="img/s9.webp" width="417" height="300" alt="White flat roof from above" loading="lazy"><figcaption class="cap">White flat roof</figcaption></figure>
+</div>
+<div class="w"><p class="note">Photos from TRC's own website and Google listing.</p></div>
+</section>
+<section class="why"><div class="w">
+<img src="img/worker.webp" width="400" height="300" alt="A roofer installing roofing material" loading="lazy">
+<div><span class="tag">Why TRC</span><h2 style="margin-bottom:0">A roofing partner since 2005</h2>
+<ul>
+<li data-r><b>Serving NC since 2005</b><span>Commercial and industrial roofing specialists.</span></li>
+<li data-r><b>Planned around your operations</b><span>Installs planned so they don't interfere with daily business.</span></li>
+<li data-r><b>Inspection and maintenance</b><span>Help prevent damage before it starts.</span></li>
+<li data-r><b>Call for a roof check</b><span>(336) 327-2509, 7 AM to 7 PM daily.</span></li>
+</ul></div>
+</div></section>
+<section id="reviews"><div class="w">
+<span class="tag">4.4 ★ · 42 Google reviews</span><h2>What clients say</h2>
+<div class="rv">
+<figure data-r><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>I started using TRC a few years ago and I am never disappointed in the work performed!  I'm a property manager and have used their services several times.  William is always on time for every appointment and the job is started promptly. …</blockquote><figcaption><b>Jan Scales</b><span>Google review</span></figcaption></figure>
+<figure data-r><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>Bill is a great stand up Guy. Been knowing him for years and He is always my go to guy for all my home improvement needs. Him and his company is very trustworthy and dependable. Whenever I call they are always there.</blockquote><figcaption><b>Kevin Peguese</b><span>Google review</span></figcaption></figure>
+<figure data-r><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>I recently had the pleasure of working with TRC Roofing &amp; Construction in November 2024, and I cannot say enough good things about my experience! From the initial consultation to the completion of the roofing project, everything was handled …</blockquote><figcaption><b>Portia Shipman</b><span>Google review</span></figcaption></figure>
+<figure data-r><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>I just had recent work done with TRC Roofing and Construction and I am extremely pleased with the entire experience. William, the owner, demonstrated professionalism from the beginning with the first phone call to when the project was …</blockquote><figcaption><b>Tiffany N. Faison</b><span>Google review</span></figcaption></figure>
+</div>
+</div></section>
+<section class="pull"><div class="w"><blockquote><p>“William is always on time for every appointment and the job is started promptly.”</p></blockquote><span>Jan Scales · Google review</span></div></section>
+<section id="coverage"><div class="w">
+<span class="tag">Coverage</span><h2>North Carolina and Virginia</h2>
+<div class="cov">
+<div class="map"><iframe title="Map centered on Greensboro, NC" loading="lazy" src="https://www.google.com/maps?q=717+Green+Valley+Rd+Ste+200%2C+Greensboro%2C+NC+27408&amp;output=embed&amp;z=6"></iframe></div>
+<div class="info"><div><b>Greensboro, NC</b>Home base · 717 Green Valley Rd Ste 200, Greensboro, NC 27408</div><div><b>North Carolina</b>Serving the state since 2005</div><div><b>Virginia</b>Commercial and industrial clients</div></div>
+</div>
+</div></section>
+<section class="faq"><div class="w">
+<div><span class="tag">FAQ</span><h2>Before you call</h2></div>
+<div>
+<details><summary>Who do you serve?</summary><p>Businesses in North Carolina and Virginia.</p></details>
+<details><summary>What roof types do you work on?</summary><p>Thermoplastic roofing, built-up roofing, asphalt shingle roofs and industrial roofing.</p></details>
+<details><summary>What are your hours?</summary><p>7 AM to 7 PM daily.</p></details>
+<details><summary>How do I reach you?</summary><p>Call (336) 327-2509.</p></details>
+</div>
+</div></section>
+<section id="final"><div class="w">
+<h2>Need a roof inspected or repaired?</h2><p>Call TRC Roofing &amp; Construction, 7 AM to 7 PM daily.</p>
+<div class="acts"><a class="btn" href="tel:+13363272509">Call (336) 327-2509</a><a class="btn out" href="#services">View roof systems</a></div>
+</div></section>
 </main>
-<footer><div class="wrap"><div class="fgrid"><div><a class="logo" href="#top"><img src="img/logo.webp" alt="TRC Roofing &amp; Construction logo"><span>TRC Roofing &amp; Construction</span></a><p>TRC Roofing &amp; Construction is located in Greensboro, NC, and serves clients in North Carolina and Virginia. The company specializes in commercial and industrial roof installations, repairs and maintenance.</p></div><div><h4>Contact</h4><p><a href="tel:+13363272509">(336) 327-2509</a></p><p>717 Green Valley Rd Ste 200, Greensboro, NC 27408</p></div><div><h4>Hours</h4><p>7 AM-7 PM daily</p></div></div>
-<div class="preview-note">Preview by <a href="https://apexxaiofficial.com">ApexX AI</a> · <a href="tel:+12056669525">(205) 666-9525</a><br>Unofficial website preview prepared for TRC Roofing &amp; Construction. Not affiliated with or published by the business.</div></div></footer>
-<div class="mbar"><a class="btn" href="tel:+13363272509"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call (336) 327-2509</a></div>
-<script>
-(function(){
- var h=document.querySelector('.hdr');function s(){h.classList.toggle('solid',window.scrollY>30)}s();addEventListener('scroll',s,{passive:true});
- var els=document.querySelectorAll('.rv');
- if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});els.forEach(function(el){io.observe(el)})}
- else{els.forEach(function(el){el.classList.add('in')})}
- var mb=document.querySelector('.mbar'),hero=document.querySelector('.hero'),band=document.querySelector('.band');function m(){if(!mb)return;var y=window.scrollY,hb=hero.offsetHeight-80,bt=band.getBoundingClientRect().top;mb.classList.toggle('show',y>hb&&bt>innerHeight-40)}m();addEventListener('scroll',m,{passive:true});
- var bg=document.querySelector('.hero .bg');
- if(bg && !matchMedia('(prefers-reduced-motion: reduce)').matches){addEventListener('scroll',function(){var y=Math.min(window.scrollY,800);bg.style.translate='0 '+(y*0.18)+'px'},{passive:true})}
-})();
-</script>
-</body></html>
+<footer><div class="w">
+<div><b>TRC Roofing &amp; Construction</b><p>717 Green Valley Rd Ste 200, Greensboro, NC 27408</p><a href="tel:+13363272509">(336) 327-2509</a></div>
+<div><b>Hours</b><p>7 AM-7 PM daily</p></div>
+<div><b>Service area</b><p>North Carolina and Virginia</p></div>
+<div class="fine"><p>This is a free website preview built for TRC Roofing &amp; Construction.</p><p>Website Only: $1,497 + $197/yr, or bundle with the ApexX AI receptionist.</p><p>Preview by ApexX AI · apexxaiofficial.com · (205) 666-9525</p></div>
+</div></footer>
+<div class="bar"><a class="btn lime" href="tel:+13363272509">Call (336) 327-2509</a></div>
+<script>(function(){var d=document,w=window,calm=matchMedia('(prefers-reduced-motion: reduce)').matches,io='IntersectionObserver'in w;
+var R=d.querySelectorAll('[data-r]'),C=d.querySelectorAll('[data-count]');
+function count(e){var to=+e.dataset.count,dp=(e.dataset.count.split('.')[1]||'').length,t0;
+function f(t){t0=t0||t;var k=Math.min((t-t0)/1400,1);e.textContent=(to*(1-Math.pow(1-k,3))).toFixed(dp);if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+if(!calm&&io){d.documentElement.classList.add('m');var o=new IntersectionObserver(function(x){x.forEach(function(n){if(n.isIntersecting){n.target.classList.add('in');o.unobserve(n.target)}})},{threshold:.12});
+R.forEach(function(e){o.observe(e)});var c=new IntersectionObserver(function(x){x.forEach(function(n){if(n.isIntersecting){count(n.target);c.unobserve(n.target)}})},{threshold:.6});C.forEach(function(e){c.observe(e)})}
+var bar=d.querySelector('.bar'),hero=d.getElementById('hero'),end=d.getElementById('final');
+function s(){bar.classList.toggle('on',hero.getBoundingClientRect().bottom<80&&end.getBoundingClientRect().top>w.innerHeight)}
+addEventListener('scroll',s,{passive:true});addEventListener('resize',s);s()})();</script>
+<script>(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var s=document.querySelector('.strip'),touched=false;['pointerdown','wheel','touchstart','keydown'].forEach(function(e){s.addEventListener(e,function(){touched=true},{passive:true})});
+addEventListener('scroll',function(){if(touched)return;var r=s.getBoundingClientRect(),p=(innerHeight-r.top)/(innerHeight+r.height);if(p>0&&p<1)s.scrollLeft=p*(s.scrollWidth-s.clientWidth)},{passive:true})})();</script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "7e769b480bb345c3a87407ffec7d25f0"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
