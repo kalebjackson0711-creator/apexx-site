@@ -1,268 +1,233 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#111317">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
 <title>Yellow Sun Contracting | Spring Lake, NC</title>
-<meta name="description" content="Roofing contractor in Spring Lake, NC">
-<link rel="preload" as="image" href="img/hero.webp">
-<style>:root{--primary:#2b2f36;--primary-2:#4a515c;--accent:#f7c11f;--on-accent:#1d1d1d;--dark:#111317;--ink:#1b1e24;--muted:#5d6470;--bg:#f8f7f3;--bg-2:#efede6;}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;overflow-x:hidden}
-img{max-width:100%;display:block}
-a{color:inherit}
-.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-.skip{position:absolute;left:-999px}
-/* header */
-.hdr{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .35s,box-shadow .35s,backdrop-filter .35s}
-.hdr.solid{background:color-mix(in srgb,var(--dark) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 30px rgba(0,0,0,.25)}
-.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:76px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;font-weight:800;letter-spacing:-.01em;font-size:1.15rem}
-.logo img{height:52px;width:auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
-.logo .mark{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--accent);color:var(--dark)}
-.nav{display:flex;gap:26px;align-items:center}
-.nav a{color:rgba(255,255,255,.86);text-decoration:none;font-weight:600;font-size:.95rem;position:relative}
-.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:2px;background:var(--accent);transition:right .3s}
-.nav a:hover::after{right:0}
-.btn{--bg:var(--accent);--fg:var(--on-accent);display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;background:var(--bg);color:var(--fg);font-weight:800;text-decoration:none;letter-spacing:.01em;box-shadow:0 10px 30px color-mix(in srgb,var(--accent) 35%,transparent);transition:transform .25s,box-shadow .25s,filter .25s;border:0;white-space:nowrap}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.05);box-shadow:0 16px 36px color-mix(in srgb,var(--accent) 45%,transparent)}
-.btn .ic{width:20px;height:20px}
-.btn.ghost{--bg:rgba(255,255,255,.08);--fg:#fff;box-shadow:none;border:1.5px solid rgba(255,255,255,.45);backdrop-filter:blur(6px)}
-.btn.ghost:hover{background:rgba(255,255,255,.16)}
-.btn.dark{--bg:var(--primary);--fg:#fff}
-/* hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--dark)}
-.hero .bg{position:absolute;inset:-6% 0;background-size:cover;background-position:var(--hero-pos,center);transform:scale(1.06);animation:kb 18s ease-in-out infinite alternate;will-change:transform}
-@keyframes kb{from{transform:scale(1.06) translate3d(0,0,0)}to{transform:scale(1.14) translate3d(-1.5%,-1%,0)}}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--dark) 94%,transparent) 0%,color-mix(in srgb,var(--dark) 78%,transparent) 45%,color-mix(in srgb,var(--dark) 18%,transparent) 100%),linear-gradient(0deg,var(--dark) 0%,transparent 35%)}
-.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:140px 0 90px}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(6px)}
-.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 30%,transparent)}
-.hero h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.035em;margin:22px 0 18px;font-weight:900}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hero p.lead{font-size:clamp(1.05rem,1.6vw,1.3rem);color:rgba(255,255,255,.86);max-width:600px;margin:0 0 30px}
-.cta-row{display:flex;flex-wrap:wrap;gap:14px}
-.hero-card{justify-self:end;width:min(380px,100%);border-radius:26px;padding:14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 30px 80px rgba(0,0,0,.35)}
-.hero-card img{border-radius:18px;width:100%;aspect-ratio:4/5;object-fit:cover}
-.hero-card.contain img{object-fit:contain;aspect-ratio:auto;background:transparent}
-.hero-card .meta{display:flex;justify-content:space-between;align-items:center;padding:14px 8px 4px;gap:10px}
-.hero-card .meta b{font-size:1.05rem}
-.hero-card .meta span{font-size:.85rem;color:rgba(255,255,255,.75)}
-.hero-in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
-.hero-in.d1{animation-delay:.1s}.hero-in.d2{animation-delay:.22s}.hero-in.d3{animation-delay:.34s}.hero-in.d4{animation-delay:.5s}
-@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-/* trust bar */
-.trust{position:relative;z-index:3;margin-top:-56px}
-.trust .bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0;background:#fff;border-radius:22px;box-shadow:0 24px 60px rgba(10,15,30,.14);overflow:hidden;border:1px solid rgba(10,15,30,.06)}
-.trust .t{display:flex;align-items:center;gap:14px;padding:22px 22px;border-right:1px solid rgba(10,15,30,.07)}
-.trust .t:last-child{border-right:0}
-.trust .t .icw{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--primary) 10%,#fff);color:var(--primary)}
-.trust .t .ic{width:24px;height:24px}
-.trust .t b{display:block;font-size:1.05rem;line-height:1.2}
-.trust .t span{font-size:.86rem;color:var(--muted)}
-.trust .stars{color:#f5b400;display:inline-flex;gap:1px;vertical-align:-2px}
-.st{width:15px;height:15px}
-/* sections */
-section{padding:100px 0}
-.kicker{display:inline-block;color:var(--primary);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin-bottom:12px}
-.kicker::before{content:"";display:inline-block;width:28px;height:3px;background:var(--accent);vertical-align:middle;margin-right:10px;border-radius:3px}
-h2{font-size:clamp(2rem,4vw,3rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 16px;font-weight:900;color:var(--ink)}
-.sub{color:var(--muted);font-size:1.08rem;max-width:640px;margin:0}
-.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:44px;flex-wrap:wrap}
-/* services */
-.svc{background:var(--bg)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{position:relative;background:#fff;border:1px solid rgba(10,15,30,.07);border-radius:22px;padding:30px 26px;transition:transform .35s,box-shadow .35s,border-color .35s;overflow:hidden}
-.card::before{content:"";position:absolute;inset:auto 0 0 0;height:4px;background:linear-gradient(90deg,var(--primary),var(--accent));transform:scaleX(0);transform-origin:left;transition:transform .4s}
-.card:hover{transform:translateY(-6px);box-shadow:0 26px 50px rgba(10,15,30,.12);border-color:transparent}
-.card:hover::before{transform:scaleX(1)}
-.card .icw{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;margin-bottom:20px;box-shadow:0 12px 24px color-mix(in srgb,var(--primary) 28%,transparent)}
-.card .ic{width:28px;height:28px}
-.card h3{margin:0 0 8px;font-size:1.2rem;letter-spacing:-.01em}
-.card p{margin:0;color:var(--muted)}
-/* why */
-.why{background:var(--dark);color:#fff;position:relative;overflow:hidden}
-.why::after{content:"";position:absolute;width:600px;height:600px;border-radius:50%;right:-200px;top:-200px;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 28%,transparent),transparent 65%)}
-.why h2{color:#fff}
-.why .sub{color:rgba(255,255,255,.75)}
-.why .kicker{color:var(--accent)}
-.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1}
-.why-media{position:relative}
-.why-media img.main{border-radius:26px;width:100%;aspect-ratio:4/4.4;object-fit:cover;box-shadow:0 30px 70px rgba(0,0,0,.45)}
-.why-media.contain img.main{object-fit:contain;background:transparent;box-shadow:none;aspect-ratio:auto}
-.why-media .float{position:absolute;left:-24px;bottom:28px;background:#fff;color:var(--ink);border-radius:18px;padding:16px 20px;display:flex;gap:14px;align-items:center;box-shadow:0 20px 40px rgba(0,0,0,.3)}
-.why-media .float b{font-size:1.6rem;letter-spacing:-.02em;display:block;line-height:1}
-.why-media .float span{font-size:.85rem;color:var(--muted)}
-.why-list{display:grid;gap:16px;margin-top:28px}
-.why-item{display:flex;gap:16px;padding:18px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08)}
-.why-item .icw{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--accent);color:var(--on-accent)}
-.why-item h3{margin:0 0 4px;font-size:1.08rem}
-.why-item p{margin:0;color:rgba(255,255,255,.72);font-size:.96rem}
-/* areas */
-.areas{background:var(--bg-2)}
-.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
-.mapbox{position:relative;border-radius:28px;background:linear-gradient(145deg,var(--primary),var(--dark));min-height:420px;overflow:hidden;box-shadow:0 30px 60px rgba(10,15,30,.2)}
-.mapbox svg.roads{position:absolute;inset:0;width:100%;height:100%;opacity:.35}
-.pin{position:absolute;display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-100%);color:#fff;font-weight:700;font-size:.85rem;text-shadow:0 2px 6px rgba(0,0,0,.5)}
-.pin .p{width:18px;height:18px;border-radius:50% 50% 50% 0;background:var(--accent);transform:rotate(-45deg);box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 30%,transparent);margin-top:6px}
-.pin.main .p{width:24px;height:24px;animation:pulse 2.2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 55%,transparent)}100%{box-shadow:0 0 0 22px transparent}}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding:0;list-style:none}
-.chips li{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid rgba(10,15,30,.08);padding:10px 16px;border-radius:999px;font-weight:600;box-shadow:0 4px 14px rgba(10,15,30,.05)}
-.chips li .ic{width:16px;height:16px;color:var(--primary)}
-/* gallery */
-.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:16px}
-.gal figure{margin:0;border-radius:20px;overflow:hidden;position:relative;background:#111}
-.gal figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.gal figure:hover img{transform:scale(1.07)}
-.gal figure figcaption{position:absolute;left:14px;bottom:12px;color:#fff;font-weight:700;font-size:.9rem;text-shadow:0 2px 10px rgba(0,0,0,.7)}
-.gal .wide{grid-column:span 2;grid-row:span 2}
-.gal .tall{grid-row:span 2}
-.gal .contain{background:linear-gradient(145deg,#fff,var(--bg-2))}
-.gal .contain img{object-fit:contain;padding:14px}
-.gal-note{margin-top:14px;color:var(--muted);font-size:.85rem}
-/* reviews */
-.rev{background:var(--bg-2)}
-.rev-top{display:grid;grid-template-columns:320px 1fr;gap:30px;align-items:stretch}
-.score{background:linear-gradient(150deg,var(--primary),var(--dark));color:#fff;border-radius:26px;padding:34px 30px;display:flex;flex-direction:column;justify-content:center;gap:10px;box-shadow:0 24px 50px rgba(10,15,30,.2)}
-.score .big{font-size:4.6rem;font-weight:900;line-height:1;letter-spacing:-.04em}
-.score .stars{color:#f5b400;display:flex;gap:3px}
-.score .stars .st{width:24px;height:24px}
-.score .g{display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.85);font-weight:600}
-.gg{width:20px;height:20px;background:#fff;border-radius:50%;padding:2px}
-.rev-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.rc{background:#fff;border-radius:22px;padding:24px;border:1px solid rgba(10,15,30,.06);box-shadow:0 10px 30px rgba(10,15,30,.05);display:flex;flex-direction:column;gap:12px}
-.rc .stars{color:#f5b400;display:flex;gap:2px}
-.rc q{quotes:"\201C" "\201D";font-size:1rem;color:#263044;white-space:pre-line}
-.rc .who{display:flex;align-items:center;gap:12px;margin-top:auto}
-.rc .av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;font-weight:800}
-.rc .who b{display:block;line-height:1.2}
-.rc .who span{font-size:.82rem;color:var(--muted);display:flex;align-items:center;gap:5px}
-.rc .who .gg{width:15px;height:15px;padding:0;background:none}
-/* faq */
-.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px}
-details{background:#fff;border:1px solid rgba(10,15,30,.08);border-radius:18px;margin-bottom:12px;overflow:hidden;transition:box-shadow .3s}
-details[open]{box-shadow:0 16px 36px rgba(10,15,30,.08)}
-summary{cursor:pointer;list-style:none;padding:20px 22px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary .pl{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--primary) 10%,#fff);color:var(--primary);transition:transform .3s;font-size:1.3rem;line-height:1}
-details[open] summary .pl{transform:rotate(45deg);background:var(--accent);color:var(--on-accent)}
-details .ans{padding:0 22px 20px;color:var(--muted)}
-/* cta band */
-.band{position:relative;overflow:hidden;color:#fff;background:var(--dark)}
-.band .bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.35}
-.band .shade{position:absolute;inset:0;background:linear-gradient(90deg,var(--dark),color-mix(in srgb,var(--primary) 70%,transparent))}
-.band .wrap{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding:80px 0}
-.band h2{color:#fff;margin:0 0 10px}
-.band p{margin:0;color:rgba(255,255,255,.82);font-size:1.1rem}
-.band .btn{font-size:1.15rem;padding:18px 30px}
-/* footer */
-footer{background:#070a12;color:rgba(255,255,255,.7);padding:50px 0 40px;font-size:.95rem}
-.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
-footer h4{color:#fff;margin:0 0 12px;font-size:1rem}
-footer a{color:rgba(255,255,255,.8)}
-.preview-note{margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:.85rem;text-align:center}
-/* mobile call bar */
-.mbar{display:none}
-/* reveal */
-.rv{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-.rv.s1{transition-delay:.08s}.rv.s2{transition-delay:.16s}.rv.s3{transition-delay:.24s}.rv.s4{transition-delay:.32s}.rv.s5{transition-delay:.4s}
+<meta name="description" content="Yellow Sun Contracting is a Spring Lake, NC roofing contractor offering roof repair, roof replacement and help with storm damage claims.">
+<link rel="canonical" href="https://apexxaiofficial.com/preview/yellow-sun-contracting/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yellow Sun Contracting">
+<meta property="og:title" content="Yellow Sun Contracting: your new website preview">
+<meta property="og:description" content="5.0★ from 15 Google reviews. Roof repair, replacement and storm damage help in Spring Lake, NC.">
+<meta property="og:url" content="https://apexxaiofficial.com/preview/yellow-sun-contracting/">
+<meta property="og:image" content="https://apexxaiofficial.com/preview/yellow-sun-contracting/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yellow Sun Contracting, roofing contractor in Spring Lake, NC">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yellow Sun Contracting: your new website preview">
+<meta name="twitter:description" content="5.0★ from 15 Google reviews. Roof repair, replacement and storm damage help in Spring Lake, NC.">
+<meta name="twitter:image" content="https://apexxaiofficial.com/preview/yellow-sun-contracting/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0}main{display:block;overflow-x:clip}img{display:block;max-width:100%;height:auto}iframe{border:0;display:block;width:100%}a{color:inherit}
+h1,h2,h3,p,figure,blockquote,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}[id]{scroll-margin-top:84px}
+.i{width:1.4em;height:1.4em;flex:none}blockquote p{white-space:pre-line}summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:12px;z-index:99}.skip:focus{left:8px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}
+.bar.on{transform:none;visibility:visible}@media(min-width:861px){.bar{display:none}}@media(max-width:860px){body{padding-bottom:76px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:root{--s:#f7c11f;--c:#2b2f36;--focus:#f7c11f}
+body{font:17px/1.65 'DM Sans',system-ui,sans-serif;background:#f8f7f3;color:#1b1e24}
+h1,h2,h3,.ds{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.1}
+h2{font-size:clamp(2.2rem,4.8vw,3.7rem)}.w{width:min(1140px,100% - 40px);margin-inline:auto}
+header{position:sticky;top:0;z-index:50;background:rgba(17,19,23,.88);backdrop-filter:blur(14px);color:#fff}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:74px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;font:400 1.35rem/1.1 'DM Serif Display',serif;min-height:44px}
+.logo i{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle,#ffe58a,var(--s) 65%);box-shadow:0 0 0 6px rgba(247,193,31,.2),0 0 26px rgba(247,193,31,.7);flex:none}
+nav{display:flex;gap:28px}nav a{text-decoration:none;font-size:.95rem;padding:10px 0}nav a:hover{color:var(--s)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 28px;border-radius:12px;background:var(--s);color:#1d1d1d;font-weight:700;text-decoration:none;text-align:center;transition:box-shadow .3s,transform .3s}
+.btn:hover{box-shadow:0 0 0 6px rgba(247,193,31,.3),0 14px 34px -10px rgba(247,193,31,.8);transform:translateY(-2px)}
+.btn.o{background:rgba(255,255,255,.06);color:#fff;border:1.5px solid rgba(255,255,255,.55)}.btn.ink{background:var(--c);color:#fff}
+header .btn{min-height:46px;padding:8px 18px;border-radius:99px;white-space:nowrap}
+#hero{position:relative;overflow:hidden;background:linear-gradient(#111317 0%,#2b2f36 42%,#6a5533 62%,#d99b2b 76%);color:#fff;text-align:center;padding-top:62px}
+.sun{position:absolute;left:50%;top:430px;width:1500px;height:1500px;margin:-750px 0 0 -750px;pointer-events:none}
+.sun i{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(rgba(255,214,90,.2) 0 5deg,transparent 5deg 15deg);-webkit-mask:radial-gradient(circle,#000 8%,transparent 55%);mask:radial-gradient(circle,#000 8%,transparent 55%)}
+.sun b{position:absolute;inset:25%;border-radius:50%;background:radial-gradient(circle,rgba(255,224,130,.85) 0,rgba(247,193,31,.4) 22%,transparent 60%)}
+.m .sun i{animation:spin 90s linear infinite}.m .sun{animation:rise 2.2s ease-out both}@keyframes spin{to{transform:rotate(1turn)}}@keyframes rise{from{transform:translateY(220px);opacity:0}}
+#hero .w{position:relative}
+.eye{font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:#ffe39a;font-weight:500}
+h1{font-size:clamp(2.8rem,6.6vw,5.6rem);max-width:12.5em;margin:16px auto;text-shadow:0 4px 30px rgba(0,0,0,.4)}h1 em{color:var(--s)}
+#hero p.sub{max-width:34em;margin:0 auto 28px;font-size:1.15rem;text-shadow:0 1px 12px rgba(0,0,0,.6)}
+.acts{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.stats{display:flex;justify-content:center;margin:30px auto 38px;max-width:640px;background:rgba(17,19,23,.55);backdrop-filter:blur(8px);border-radius:18px;padding:12px 0}
+.stats div{flex:1;border-left:1px solid rgba(255,255,255,.2)}.stats div:first-child{border:0}.stats b{display:block;font:400 2rem/1.15 'DM Serif Display',serif;color:var(--s)}.stats div>span{font-size:.82rem;color:#e8e6df}
+.horizon{position:relative;margin:0 auto -1px;width:min(1180px,100% - 24px);border-radius:28px 28px 0 0;overflow:hidden;height:clamp(230px,42vw,520px);box-shadow:0 -20px 60px -10px rgba(17,19,23,.55)}
+.horizon img{width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.trust{background:var(--c);color:#fff}.trust ul{display:grid;grid-template-columns:repeat(3,1fr)}.trust li{display:flex;gap:14px;align-items:center;justify-content:center;padding:24px 8px}
+.trust .i{color:var(--s);width:2rem;height:2rem}.trust b{display:block}.trust small{color:#c4c8d0}
+section.p{padding:clamp(66px,8vw,112px) 0}.center{text-align:center;max-width:36em;margin:0 auto 46px}.center p{margin-top:14px;color:#5d6470}
+.storm .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.storm .intro{position:sticky;top:110px}.storm .intro p{margin:18px 0 28px;color:#5d6470;font-size:1.1rem}
+.check li{display:flex;gap:20px;background:#fff;border-radius:18px;padding:24px 26px;margin-bottom:14px;box-shadow:0 18px 40px -34px rgba(20,20,30,.7)}
+.check .box{flex:none;width:38px;height:38px;border-radius:10px;border:2px solid var(--c);display:grid;place-items:center;transition:background .4s .3s,border-color .4s .3s}
+.check .box .i{stroke-width:3}.m .check .box .i{stroke-dasharray:30;stroke-dashoffset:30;transition:stroke-dashoffset .5s .45s}.m .check .in .box .i{stroke-dashoffset:0}
+.check .box{background:var(--s);border-color:var(--s)}.m .check li:not(.in) .box{background:transparent;border-color:var(--c)}
+.check h3{font-size:1.45rem}.check p{color:#5d6470}
+.night{background:#111317;color:#fff}.night .center p{color:#c4c8d0}
+.svcs{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#343945;border-radius:24px;overflow:hidden}
+.svcs article{background:#111317;padding:40px 36px;display:grid;grid-template-columns:auto 1fr;gap:6px 24px;transition:background .4s}
+.svcs article:hover{background:radial-gradient(circle at 0 0,#4a3b14,#111317 70%)}.svcs .i{grid-row:span 2;width:3rem;height:3rem;color:var(--s);stroke-width:1.4}.svcs h3{font-size:1.75rem}.svcs p{color:#c4c8d0}
+.gal{columns:3;column-gap:16px}.gal button{display:block;width:100%;padding:0;border:0;background:none;margin-bottom:16px;border-radius:18px;overflow:hidden;cursor:zoom-in;break-inside:avoid}
+.gal img{width:100%;transition:transform .6s}.gal button:hover img{transform:scale(1.05)}.gal .tall img{aspect-ratio:3/4;object-fit:cover}
+.note{font-size:.85rem;color:#5d6470;margin-top:8px;text-align:center}
+dialog{border:0;padding:0;background:transparent;max-width:94vw;max-height:92vh}dialog::backdrop{background:rgba(10,11,14,.92)}dialog img{max-width:94vw;max-height:80vh;border-radius:12px;margin:auto}
+dialog button{display:block;margin:12px auto 0;min-height:48px;padding:0 30px;border-radius:99px;border:0;background:var(--s);font:700 1rem 'DM Sans',sans-serif;cursor:pointer}
+.why{background:#efede6}.why .w{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.why figure{position:relative}.why figure img{border-radius:999px 999px 24px 24px;width:100%;aspect-ratio:4/4.4;object-fit:cover}
+.why li{padding:20px 0;border-top:1px solid #d5d1c4;display:flex;gap:18px}.why .i{width:1.8rem;height:1.8rem;color:#9a7300}.why h3{font-size:1.35rem}.why li p{color:#5d6470}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.steps li{counter-increment:s;padding:44px 22px 0;border-top:2px solid #d8d4c6;position:relative}
+.steps li::before{content:counter(s);position:absolute;top:-24px;left:22px;width:46px;height:46px;border-radius:50%;background:var(--s);display:grid;place-items:center;font:400 1.4rem 'DM Serif Display';box-shadow:0 0 0 8px #f8f7f3}
+.steps h3{font-size:1.4rem;margin-bottom:8px}.steps p{color:#5d6470}
+.quote{background:radial-gradient(circle at 50% 115%,#ffe27a,var(--s) 45%,#e8a414);text-align:center;padding:clamp(76px,10vw,140px) 0}
+.quote p{font:italic 400 clamp(2rem,4.8vw,3.8rem)/1.22 'DM Serif Display',serif;max-width:18em;margin:0 auto}.quote cite{display:block;margin-top:24px;font-style:normal;font-weight:700}
+.revs{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}.rev{flex:1 1 320px;max-width:366px;background:#fff;border-radius:20px;padding:30px;box-shadow:0 24px 50px -40px rgba(20,20,30,.8);display:flex;flex-direction:column}
+.st{color:#c48f00;letter-spacing:3px;margin-bottom:10px}.by{margin-top:auto;padding-top:18px;font-weight:700}.by span{display:block;font-weight:400;font-size:.85rem;color:#5d6470}
+.area{background:#efede6}.area .w{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:28px;overflow:hidden;background:var(--c);color:#fff}
+.area .w>div{padding:clamp(28px,5vw,60px)}.area p{margin:16px 0 28px;color:#d5d8de}.area iframe{height:100%;min-height:380px;background:#dcd9cd}
+.faq{max-width:760px}details{border-bottom:1px solid #d5d1c4}summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:74px;font:400 1.35rem/1.3 'DM Serif Display',serif}
+summary::after{content:"☀";font-size:1.4rem;color:#b58400;transition:transform .4s}details[open] summary::after{transform:rotate(90deg)}details p{padding-bottom:24px;color:#5d6470}
+#final{position:relative;overflow:hidden;background:#111317 url(img/shingle.webp) center/cover;color:#fff;text-align:center;padding:clamp(86px,11vw,150px) 0}
+#final::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 120%,rgba(247,193,31,.75),rgba(17,19,23,.88) 62%)}
+#final .w{position:relative}#final h2{font-size:clamp(2.5rem,6.4vw,5rem)}#final p{margin:14px 0 32px;font-size:1.18rem}
+.ft{background:#111317;color:#b9bec7;padding:54px 0 38px;font-size:.94rem;border-top:4px solid var(--s)}.ft .w{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+.ft b{display:block;color:#fff;font:400 1.3rem 'DM Serif Display',serif;margin-bottom:6px}.ft a{color:var(--s);display:inline-flex;align-items:center;min-height:44px}
+.ft .prev{grid-column:1/-1;border-top:1px solid #2b2f36;padding-top:22px}
+.bar{background:#111317}.bar .btn{width:100%}
+.m [data-r]{opacity:0;transform:scale(.96);transition:opacity .8s,transform .8s}.m [data-r].in{opacity:1;transform:none}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr;row-gap:48px}}
+@media(max-width:860px){nav{display:none}.logo{font-size:1.02rem}header .btn{font-size:.9rem;padding:8px 12px}.logo i{width:20px;height:20px}
+#hero{padding-top:34px}.acts .btn{width:100%}.stats b{font-size:1.6rem}.stats div>span{font-size:.72rem}.horizon{height:250px}
+.trust ul,.storm .w,.svcs,.why .w,.area .w,.ft .w,.steps{grid-template-columns:1fr}.trust li{justify-content:flex-start;padding:14px 0}.storm .w{gap:30px}.storm .intro{position:static}
+.gal{columns:2;column-gap:10px}.gal button{margin-bottom:10px}.svcs article{padding:28px 22px}.area iframe{min-height:300px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w">
+<a class="logo" href="#hero"><i></i>Yellow Sun Contracting</a>
+<nav aria-label="Sections"><a href="#storm">Storm damage</a><a href="#services">Services</a><a href="#work">Roofs</a><a href="#reviews">Reviews</a></nav>
+<a class="btn" href="tel:+19195893182" aria-label="Call (919) 589-3182">(919) 589-3182</a>
+</div></header>
+<main id="main">
+<section id="hero">
+<div class="sun" aria-hidden="true"><i></i><b></b></div>
+<div class="w">
+<p class="eye">Spring Lake, NC · Mon–Sat 8 AM–7 PM</p>
+<h1>Storm hit your roof? <em>Let’s make it right.</em></h1>
+<p class="sub">Roof repair and replacement, plus help working through storm damage and insurance claims.</p>
+<div class="acts"><a class="btn" href="tel:+19195893182"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call (919) 589-3182</a><a class="btn o" href="#storm">Storm damage help</a></div>
+<div class="stats"><div><b><span data-count="5.0">5.0</span> ★</b><span>Google rating</span></div><div><b data-count="15">15</b><span>Google reviews</span></div><div><b>6 days</b><span>Mon–Sat</span></div></div>
+</div>
+<div class="horizon"><img src="img/hero.webp" alt="A home with a new roof in the Spring Lake area" width="1400" height="1050" fetchpriority="high"></div>
+</section>
+<div class="trust"><ul class="w">
+<li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><div><b>Mon–Sat 8 AM–7 PM</b><small>Sunday closed</small></div></li>
+<li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v11h14V10"/></svg><div><b>Onsite services</b><small>We come to you</small></div></li>
+<li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Spring Lake, NC</b><small>Bragg Blvd</small></div></li>
+</ul></div>
 
-svg.ic{width:24px;height:24px}
-.hero-card .meta .ic{width:44px;height:44px;padding:10px;border-radius:50%;background:var(--accent);color:var(--on-accent);flex:none}
-.hero-card.contain{background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.06))}
-.logo span{line-height:1.1}
-.score{justify-content:flex-start;position:sticky;top:110px;align-self:start;min-height:300px;justify-content:center}
-.rev-cards{grid-template-columns:1fr 1fr;align-items:start}
-@media (max-width:980px){.score{position:static;min-height:0}.rev-top{grid-template-columns:1fr}}
-@media (max-width:640px){
- .logo img + span{display:none}
- .mbar{transform:translateY(140%);transition:transform .35s;pointer-events:none}.mbar.show{transform:none;pointer-events:auto}
- .logo{font-size:1rem;gap:8px}.logo img{height:40px;max-width:120px}
- .hdr .btn{padding:10px 13px;font-size:.88rem}
- .hdr .wrap{gap:10px}
- .hero h1{font-size:clamp(2.2rem,10vw,3rem)}
- .hero-card{width:100%}
- .trust .t b,.trust .t span{white-space:normal}
-}
+<section class="p storm" id="storm"><div class="w">
+<div class="intro"><h2>Storm just passed? Do this now.</h2><p>Wind damage isn’t always obvious from the driveway. Work down this list, then call.</p><a class="btn ink" href="tel:+19195893182"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(919) 589-3182</a></div>
+<ul class="check">
+<li data-r><span class="box"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></span><div><h3>Stay off the roof</h3><p>Look from the ground or a window. Wet or damaged shingles are not safe to walk on.</p></div></li>
+<li data-r><span class="box"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></span><div><h3>Photograph what you see</h3><p>Missing shingles, debris, ceiling stains. Note the date of the storm.</p></div></li>
+<li data-r><span class="box"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></span><div><h3>Have the roof looked at</h3><p>Call for an onsite visit so damage gets documented.</p></div></li>
+<li data-r><span class="box"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></span><div><h3>Ask about your insurance claim</h3><p>Yellow Sun helps with documentation for wind and storm damage claims.</p></div></li>
+</ul></div></section>
 
-
-.menu{background:var(--bg-2)}
-.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
-.mcat{background:#fff;border-radius:22px;padding:26px 26px 14px;border:1px solid rgba(10,15,30,.07);box-shadow:0 10px 30px rgba(10,15,30,.05)}
-.mcat h3{margin:0 0 10px;font-size:1.25rem;color:var(--primary);display:flex;align-items:center;gap:10px}
-.mcat h3::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--accent),transparent)}
-.mcat ul{list-style:none;margin:0;padding:0}
-.mcat li{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px dashed rgba(10,15,30,.12)}
-.mcat li:last-child{border-bottom:0}
-.mi b{display:block;line-height:1.3}.md{display:block;color:var(--muted);font-size:.88rem;margin-top:2px}
-.mp{font-weight:800;color:var(--primary);white-space:nowrap}
-.menu-img{margin-top:26px;border-radius:24px;width:100%;max-height:420px;object-fit:cover}
-@media (max-width:980px){.mgrid{grid-template-columns:1fr}}
-
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.hero .bg{animation:none}.hero-in{animation:none}.pin.main .p{animation:none}}
-@media (max-width:980px){
- .nav{display:none}
- .hero .wrap{grid-template-columns:1fr;padding:120px 0 110px}
- .hero-card{justify-self:start;width:min(420px,100%)}
- .grid{grid-template-columns:repeat(2,1fr)}
- .why-grid,.area-grid,.faq-grid,.rev-top{grid-template-columns:1fr}
- .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:180px}
- .fgrid{grid-template-columns:1fr}
-}
-@media (max-width:640px){
- section{padding:72px 0}
- .wrap{width:calc(100% - 32px)}
- .hdr .wrap{height:66px}.logo img{height:44px}
- .hdr .btn{padding:10px 14px;font-size:.9rem}
- .grid{grid-template-columns:1fr}
- .rev-cards{grid-template-columns:1fr}
- .trust .bar{grid-template-columns:1fr 1fr}
- .trust .t{padding:16px 14px;border-bottom:1px solid rgba(10,15,30,.06)}
- .trust .t:nth-child(2n){border-right:0}
- .why-media .float{left:10px}
- .gal{grid-auto-rows:150px}
- .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:10px}
- .mbar a{flex:1;justify-content:center;padding:16px;border-radius:16px;font-size:1.05rem}
- body{padding-bottom:84px}
- footer{padding-bottom:30px}
-}
-</style></head><body>
-<!-- Website preview built by ApexX AI for Yellow Sun Contracting. Unofficial preview. -->
-<header class="hdr"><div class="wrap"><a class="logo" href="#top"><span class="mark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12 12 4l10 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg></span><span>Yellow Sun Contracting</span></a><nav class="nav"><a href="#services">Services</a><a href="#why">Why us</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav><a class="btn" href="tel:+19195893182"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>(919) 589-3182</span></a></div></header>
-<main id="top">
-<section class="hero"><div class="bg" style="background-image:url('img/hero.webp')" role="img" aria-label="A home with a new roof in the Spring Lake area"></div><div class="shade"></div>
-<div class="wrap"><div>
-<span class="eyebrow hero-in"><span class="dot"></span>Spring Lake, NC · Mon-Sat 8 AM-7 PM</span>
-<h1 class="hero-in d1">Roofing done right, <em>and a partner when storms hit.</em></h1>
-<p class="lead hero-in d2">Roof repair and roof replacement for homeowners, plus help working through storm damage and insurance claims. Call (919) 589-3182.</p>
-<div class="cta-row hero-in d3"><a class="btn" href="tel:+19195893182"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call (919) 589-3182</a><a class="btn ghost" href="#services">See services</a></div>
+<section class="p night" id="services"><div class="w">
+<div class="center"><h2>Roof repair, replacement and storm help</h2><p>What Yellow Sun Contracting offers homeowners.</p></div>
+<div class="svcs">
+<article><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 7a4 4 0 0 1 6-3l-3 3 1 2 2 1 3-3a5 5 0 0 1-7 6l-8 8-3-3 8-8a5 5 0 0 1 1-3z" transform="scale(.92) translate(1 1)"/></svg><h3>Roof repair</h3><p>Roof repairs for homeowners.</p></article>
+<article><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l10-8 10 8M5 10v10h14V10M9 20v-5h6v5"/></svg><h3>Roof replacement</h3><p>Full roof replacement.</p></article>
+<article><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><h3>Storm damage</h3><p>Help with wind and storm damage, including documentation for insurance claims.</p></article>
+<article><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><h3>Onsite service</h3><p>Service at your home.</p></article>
 </div></div></section>
-<div class="trust"><div class="wrap"><div class="bar rv"><div class="t"><div class="icw"><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg></div><div><b>5.0 <span class="stars" aria-label="5.0 out of 5 stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span></b><span>15 Google reviews</span></div></div><div class="t"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Mon-Sat 8 AM-7 PM</b><span>Sunday closed</span></div></div><div class="t"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg></div><div><b>Onsite services</b><span>We come to you</span></div></div><div class="t"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>Spring Lake, NC</b><span>Bragg Blvd</span></div></div></div></div></div>
 
-<section class="svc" id="services"><div class="wrap"><div class="head rv"><div><span class="kicker">Services</span><h2>Roof repair, replacement and storm help</h2><p class="sub">What Yellow Sun Contracting offers homeowners.</p></div><a class="btn dark" href="tel:+19195893182"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>(919) 589-3182</a></div><div class="grid"><article class="card rv s1"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Roof repair</h3><p>Roof repairs for homeowners.</p></article><article class="card rv s2"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12 12 4l10 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg></div><h3>Roof replacement</h3><p>Full roof replacement.</p></article><article class="card rv s3"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Storm damage</h3><p>Help with wind and storm damage, including documentation for insurance claims.</p></article><article class="card rv s1"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3>Onsite service</h3><p>Service at your home.</p></article></div></div></section>
-<section class="why" id="why"><div class="wrap why-grid"><div class="why-media rv"><img class="main" src="img/g6.webp" alt="Home with a finished roof" loading="lazy"><div class="float"><div><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg></div><div><b>5.0 ★</b><span>15 Google reviews</span></div></div></div><div class="rv s1"><span class="kicker">Why Yellow Sun Contracting</span><h2>Straight answers, finished jobs</h2><p class="sub">Yellow Sun Contracting is a roofing contractor based in Spring Lake, NC.</p><div class="why-list"><div class="why-item rv s1"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z"/></svg></div><div><h3>5.0 stars on Google</h3><p>From 15 Google reviews.</p></div></div><div class="why-item rv s2"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><div><h3>Insurance claim help</h3><p>Reviewers say William worked through their insurance carrier to find a solution.</p></div></div><div class="why-item rv s3"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3>Open six days</h3><p>Mon-Sat 8 AM to 7 PM.</p></div></div><div class="why-item rv s4"><div class="icw"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><div><h3>Call to talk it through</h3><p>(919) 589-3182</p></div></div></div></div></div></section>
+<section class="p" id="work"><div class="w">
+<div class="center"><h2>Roofs and homes</h2><p>Tap a photo to see it larger.</p></div>
+<div class="gal">
+<button type="button"><img src="img/shingle.webp" alt="New shingles" width="900" height="675" loading="lazy"></button>
+<button type="button" class="tall"><img src="img/g8.webp" alt="Home exterior" width="631" height="1400" loading="lazy" style="object-position:center 40%"></button>
+<button type="button"><img src="img/g4.webp" alt="Home with new roof" width="900" height="675" loading="lazy"></button>
+<button type="button" class="tall"><img src="img/g9.webp" alt="Home entry" width="631" height="1400" loading="lazy"></button>
+<button type="button"><img src="img/g5.webp" alt="Home with new roof" width="900" height="675" loading="lazy"></button>
+<button type="button"><img src="img/g6.webp" alt="Home with a finished roof" width="900" height="675" loading="lazy"></button>
+</div><p class="note">Photos from Yellow Sun Contracting’s Google listing.</p>
+<dialog aria-label="Photo"><img alt=""><form method="dialog"><button>Close</button></form></dialog>
+</div></section>
 
-<section id="gallery"><div class="wrap"><div class="head rv"><div><span class="kicker">Gallery</span><h2>Roofs and homes</h2></div></div><div class="gal"><figure class="wide rv s1"><img src="img/shingle.webp" alt="New shingles" loading="lazy"></figure><figure class=" rv s2"><img src="img/g4.webp" alt="Home with new roof" loading="lazy"></figure><figure class=" rv s3"><img src="img/g5.webp" alt="Home with new roof" loading="lazy"></figure><figure class="tall rv s4"><img src="img/g8.webp" alt="Home exterior" loading="lazy"></figure><figure class="tall rv s1"><img src="img/g9.webp" alt="Home entry" loading="lazy"></figure></div><p class="gal-note">Photos from Yellow Sun Contracting&#x27;s Google listing.</p></div></section>
-<section class="rev" id="reviews"><div class="wrap">
-<div class="head rv"><div><span class="kicker">Reviews</span><h2>What customers say on Google</h2></div></div>
-<div class="rev-top"><div class="score rv"><div class="big">5.0</div><div class="stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></div><div class="g"><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg> 15 Google reviews</div></div>
-<div class="rev-cards"><article class="rc rv s1"><div class="stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></div><q>From the very beginning William was very respectful and courteous. He got what needed to be done when other’s  couldn’t.  Our roof was completed in one day. They cleaned the area and I couldn’t even tell they were there - except for my …</q><div class="who"><div class="av">S</div><div><b>Sherry tassin</b><span><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg> Google review · 2 years ago</span></div></div></article><article class="rc rv s2"><div class="stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></div><q>Yellow Sun Contracting did a excellent job on my roof.  William and Ali were very professional and knowledgeable.  They explained the whole process of replacing my roof and answered any questions that I had about job.  I would HIGHLY recommend them if you have any roofing needs....they are AWESOME!!!!</q><div class="who"><div class="av">K</div><div><b>KC Lion Squad</b><span><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg> Google review · 3 years ago</span></div></div></article><article class="rc rv s1"><div class="stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></div><q>I am leaving this review after completion of an amazing experience with Yellow Sun Contracting. Two years ago my house suffered severe wind damage, following a microburst. following the storm, my insurance company assessed no damage to my …</q><div class="who"><div class="av">N</div><div><b>Nate Lambert</b><span><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg> Google review · 2 years ago</span></div></div></article><article class="rc rv s2"><div class="stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></div><q>I have needed roof repairs for a few years but never got around to it. William helped me work through my insurance carrier to find the best solution for us. He told us day one he was committed to making it right. It took him almost 8 months …</q><div class="who"><div class="av">D</div><div><b>Daniel Baugher</b><span><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg> Google review · a year ago</span></div></div></article><article class="rc rv s1"><div class="stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></div><q>We had a great experience with this company. Initially our insurance company rejected our claim of wind/storm damage. Yellow sun helped us with extra documentation to help prove the storm damage. They were professional, easy to work with …</q><div class="who"><div class="av">A</div><div><b>Alison J</b><span><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-3.9H24v7.3h12c-.2 2-1.5 5-4.4 7l6.7 5.2C42.2 36.7 45 31.1 45 24.5z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-6.9-5.3c-1.8 1.3-4.3 2.2-7.6 2.2-5.8 0-10.7-3.8-12.5-9.1l-7.1 5.5C8 41.2 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.5 28.5c-.5-1.4-.7-2.9-.7-4.5s.3-3.1.7-4.5l-7.1-5.5C2.9 17 2 20.4 2 24s.9 7 2.4 10z"/><path fill="#EA4335" d="M24 10.4c4.1 0 6.9 1.8 8.5 3.3l6.2-6C34.9 4.2 29.9 2 24 2 15.4 2 8 6.8 4.4 14l7.1 5.5c1.8-5.3 6.7-9.1 12.5-9.1z"/></svg> Google review · 2 years ago</span></div></div></article></div></div></div></section>
-<section id="faq"><div class="wrap faq-grid"><div class="rv"><span class="kicker">FAQ</span><h2>Questions, answered</h2><p class="sub">Don't see your question? Give Yellow Sun Contracting a call at <a href="tel:+19195893182">(919) 589-3182</a>.</p></div><div><details class="rv s1" open><summary>What are your hours?<span class="pl">+</span></summary><div class="ans">Monday to Saturday 8 AM to 7 PM, closed Sunday.</div></details><details class="rv s2"><summary>Do you help with insurance claims?<span class="pl">+</span></summary><div class="ans">Yellow Sun Contracting helps with wind and storm damage, including documentation for insurance claims.</div></details><details class="rv s3"><summary>How do I get a quote?<span class="pl">+</span></summary><div class="ans">Call (919) 589-3182.</div></details></div></div></section>
-<section class="band"><div class="bg" style="background-image:url('img/hero.webp')"></div><div class="shade"></div><div class="wrap"><div class="rv"><h2>Need a roof you can count on?</h2><p>Call Yellow Sun Contracting.</p></div><a class="btn rv s1" href="tel:+19195893182"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call (919) 589-3182</a></div></section>
+<section class="p why"><div class="w">
+<div><h2 style="margin-bottom:28px">Straight answers, finished jobs</h2>
+<ul>
+<li data-r><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><div><h3>5.0 stars on Google</h3><p>From 15 Google reviews.</p></div></li>
+<li data-r><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v11h14V10"/></svg><div><h3>Insurance claim help</h3><p>Reviewers say William worked through their insurance carrier to find a solution.</p></div></li>
+<li data-r><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><div><h3>Open six days</h3><p>Monday to Saturday, 8 AM to 7 PM.</p></div></li>
+<li data-r><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><h3>Call to talk it through</h3><p>(919) 589-3182</p></div></li>
+</ul></div>
+<figure data-r><img src="img/g6.webp" alt="Home with a finished roof" width="900" height="675" loading="lazy"></figure>
+</div></section>
+
+<section class="p"><div class="w"><div class="center"><h2>From first call to finished roof</h2></div>
+<ol class="steps">
+<li data-r><h3>Call</h3><p>Ring (919) 589-3182 and tell us what happened.</p></li>
+<li data-r><h3>Onsite look</h3><p>The roof gets checked at your home.</p></li>
+<li data-r><h3>Plan</h3><p>Talk through repair or replacement, and your claim if there is one.</p></li>
+<li data-r><h3>Roof work</h3><p>The repair or replacement gets done at your home.</p></li>
+</ol></div></section>
+
+<section class="quote" aria-label="Featured review"><div class="w"><blockquote data-r><p>“They explained the whole process of replacing my roof and answered any questions that I had about job.”</p><cite>★★★★★ KC Lion Squad · Google review</cite></blockquote></div></section>
+
+<section class="p" id="reviews"><div class="w"><div class="center"><h2>Homeowners, in their words</h2><p>5.0 ★ from 15 Google reviews.</p></div>
+<div class="revs">
+<blockquote class="rev" data-r><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>We had a great experience with this company. Initially our insurance company rejected our claim of wind/storm damage. Yellow sun helped us with extra documentation to help prove the storm damage. They were professional, easy to work with …</p><p class="by">Alison J<span>Google review · 2 years ago</span></p></blockquote>
+<blockquote class="rev" data-r><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>I have needed roof repairs for a few years but never got around to it. William helped me work through my insurance carrier to find the best solution for us. He told us day one he was committed to making it right. It took him almost 8 months …</p><p class="by">Daniel Baugher<span>Google review · a year ago</span></p></blockquote>
+<blockquote class="rev" data-r><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>I am leaving this review after completion of an amazing experience with Yellow Sun Contracting. Two years ago my house suffered severe wind damage, following a microburst. following the storm, my insurance company assessed no damage to my …</p><p class="by">Nate Lambert<span>Google review · 2 years ago</span></p></blockquote>
+<blockquote class="rev" data-r><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>From the very beginning William was very respectful and courteous. He got what needed to be done when other’s  couldn’t.  Our roof was completed in one day. They cleaned the area and I couldn’t even tell they were there - except for my …</p><p class="by">Sherry tassin<span>Google review · 2 years ago</span></p></blockquote>
+<blockquote class="rev" data-r><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>Yellow Sun Contracting did a excellent job on my roof.  William and Ali were very professional and knowledgeable.  They explained the whole process of replacing my roof and answered any questions that I had about job.  I would HIGHLY recommend them if you have any roofing needs....they are AWESOME!!!!</p><p class="by">KC Lion Squad<span>Google review · 3 years ago</span></p></blockquote>
+</div></div></section>
+
+<section class="p area" id="area"><div class="w">
+<div><h2>Spring Lake, NC</h2><p>Yellow Sun Contracting is a roofing contractor based on Bragg Blvd in Spring Lake, with onsite service. Call to confirm we cover your address.</p><a class="btn" href="tel:+19195893182">Call (919) 589-3182</a></div>
+<iframe title="Map of Spring Lake, North Carolina" loading="lazy" src="https://www.google.com/maps?q=Spring+Lake%2C+NC&amp;output=embed"></iframe>
+</div></section>
+
+<section class="p" id="faq"><div class="w faq"><div class="center"><h2>Questions homeowners ask</h2></div>
+<details><summary>What are your hours?</summary><p>Monday to Saturday 8 AM to 7 PM, closed Sunday.</p></details>
+<details><summary>Do you help with insurance claims?</summary><p>Yellow Sun Contracting helps with wind and storm damage, including documentation for insurance claims.</p></details>
+<details><summary>Do you repair roofs or only replace them?</summary><p>Both: roof repair and full roof replacement.</p></details>
+<details><summary>How do I get a quote?</summary><p>Call (919) 589-3182.</p></details>
+</div></section>
+
+<section id="final"><div class="w">
+<h2>Need a roof you can count on?</h2><p>Call Yellow Sun Contracting.</p>
+<div class="acts"><a class="btn" href="tel:+19195893182"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call (919) 589-3182</a><a class="btn o" href="#work">See the roofs</a></div>
+</div></section>
 </main>
-<footer><div class="wrap"><div class="fgrid"><div><a class="logo" href="#top"><span class="mark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12 12 4l10 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg></span><span>Yellow Sun Contracting</span></a><p>Yellow Sun Contracting is a roofing contractor based in Spring Lake, NC.</p></div><div><h4>Contact</h4><p><a href="tel:+19195893182">(919) 589-3182</a></p><p>1006 N Bragg Blvd #145, Spring Lake, NC 28390</p></div><div><h4>Hours</h4><p>Mon-Sat 8 AM-7 PM · Sunday closed</p></div></div>
-<div class="preview-note">Preview by <a href="https://apexxaiofficial.com">ApexX AI</a> · <a href="tel:+12056669525">(205) 666-9525</a><br>Unofficial website preview prepared for Yellow Sun Contracting. Not affiliated with or published by the business.</div></div></footer>
-<div class="mbar"><a class="btn" href="tel:+19195893182"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call (919) 589-3182</a></div>
-<script>
-(function(){
- var h=document.querySelector('.hdr');function s(){h.classList.toggle('solid',window.scrollY>30)}s();addEventListener('scroll',s,{passive:true});
- var els=document.querySelectorAll('.rv');
- if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});els.forEach(function(el){io.observe(el)})}
- else{els.forEach(function(el){el.classList.add('in')})}
- var mb=document.querySelector('.mbar'),hero=document.querySelector('.hero'),band=document.querySelector('.band');function m(){if(!mb)return;var y=window.scrollY,hb=hero.offsetHeight-80,bt=band.getBoundingClientRect().top;mb.classList.toggle('show',y>hb&&bt>innerHeight-40)}m();addEventListener('scroll',m,{passive:true});
- var bg=document.querySelector('.hero .bg');
- if(bg && !matchMedia('(prefers-reduced-motion: reduce)').matches){addEventListener('scroll',function(){var y=Math.min(window.scrollY,800);bg.style.translate='0 '+(y*0.18)+'px'},{passive:true})}
-})();
-</script>
-</body></html>
+<footer class="ft"><div class="w">
+<div><b>Yellow Sun Contracting</b>1006 N Bragg Blvd #145, Spring Lake, NC 28390<br><a href="tel:+19195893182">(919) 589-3182</a></div>
+<div><b>Hours</b>Mon–Sat 8 AM–7 PM<br>Sunday closed</div>
+<div><b>Area</b>Spring Lake, NC</div>
+<div class="prev">Preview by ApexX AI · <a href="https://apexxaiofficial.com">apexxaiofficial.com</a> · (205) 666-9525<br>This is a free website preview built for Yellow Sun Contracting. Website Only: $1,497 + $197/yr (optionally bundle with the ApexX AI receptionist).</div>
+</div></footer>
+<div class="bar"><a class="btn" href="tel:+19195893182"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call (919) 589-3182</a></div>
+<script>(function(){var g=document.querySelector('dialog'),im=g.querySelector('img');document.querySelectorAll('.gal button').forEach(function(b){b.addEventListener('click',function(){var s=b.querySelector('img');im.src=s.src;im.alt=s.alt;g.showModal()})});g.addEventListener('click',function(e){if(e.target===g)g.close()})})()</script>
+
+<script>(function(){var d=document,w=window,calm=matchMedia('(prefers-reduced-motion: reduce)').matches,io='IntersectionObserver'in w;
+function count(e){var s=e.dataset.count,to=+s,dp=(s.split('.')[1]||'').length,t0;
+function f(t){t0=t0||t;var k=Math.min((t-t0)/1400,1);e.textContent=(to*(1-Math.pow(1-k,3))).toFixed(dp);if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+if(!calm&&io){d.documentElement.classList.add('m');var o=new IntersectionObserver(function(x){x.forEach(function(n){if(n.isIntersecting){n.target.classList.add('in');o.unobserve(n.target)}})},{threshold:.12});
+d.querySelectorAll('[data-r]').forEach(function(e){o.observe(e)});var c=new IntersectionObserver(function(x){x.forEach(function(n){if(n.isIntersecting){count(n.target);c.unobserve(n.target)}})},{threshold:.6});d.querySelectorAll('[data-count]').forEach(function(e){c.observe(e)})}
+var bar=d.querySelector('.bar'),hero=d.getElementById('hero'),end=d.getElementById('final');
+function s(){bar.classList.toggle('on',hero.getBoundingClientRect().bottom<80&&end.getBoundingClientRect().top>w.innerHeight)}
+addEventListener('scroll',s,{passive:true});addEventListener('resize',s);s()})();</script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "7e769b480bb345c3a87407ffec7d25f0"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
